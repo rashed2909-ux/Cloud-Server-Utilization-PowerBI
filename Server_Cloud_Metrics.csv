@@ -1,0 +1,1201 @@
+Log_ID,Date,Server_Name,Environment,Region,OS_Type,Owner_Team,CPU_Usage_Pct,RAM_Usage_Pct,Cost_USD,Uptime_Pct
+LOG-50001,2026-01-12,SRV-104,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,68.9,66.0,636.54,99.9
+LOG-50002,2026-12-04,SRV-104,Production,Azure-UAE,Windows Server,Data Engineering,27.8,71.2,689.75,99.76
+LOG-50003,2026-11-23,SRV-120,Testing,Jeddah-DC,Windows Server,Internal Apps,10.4,21.2,430.86,99.68
+LOG-50004,2026-03-05,SRV-117,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,39.8,72.1,352.76,98.7
+LOG-50005,2026-03-29,SRV-101,Production,Azure-UAE,Linux Ubuntu,Data Engineering,79.9,88.3,1079.59,99.76
+LOG-50006,2026-03-17,SRV-111,Development,Azure-UAE,Windows Server,Data Engineering,15.9,14.9,692.35,99.32
+LOG-50007,2026-02-10,SRV-120,Production,Jeddah-DC,Windows Server,Cybersecurity,93.9,59.8,1152.16,99.97
+LOG-50008,2026-05-13,SRV-112,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,19.1,12.8,727.27,97.59
+LOG-50009,2026-03-05,SRV-115,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,78.1,89.7,540.54,99.58
+LOG-50010,2026-09-03,SRV-113,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,12.3,25.5,499.63,97.96
+LOG-50011,2026-11-13,SRV-119,Production,Azure-UAE,Linux Ubuntu,E-Commerce,72.0,84.6,1018.23,99.99
+LOG-50012,2026-08-09,SRV-112,Production,Jeddah-DC,Windows Server,E-Commerce,62.5,71.8,618.27,99.63
+LOG-50013,2026-07-12,SRV-111,Development,Riyadh-DC,Windows Server,Data Engineering,16.3,24.7,842.91,97.95
+LOG-50014,2026-04-21,SRV-104,Staging,Riyadh-DC,Windows Server,E-Commerce,46.1,36.9,396.38,99.64
+LOG-50015,2026-01-06,SRV-111,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,10.2,5.0,600.6,97.06
+LOG-50016,2026-02-10,SRV-113,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,35.5,67.1,427.04,99.25
+LOG-50017,2026-02-19,SRV-117,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,28.1,61.2,605.33,99.34
+LOG-50018,2026-12-06,SRV-113,Production,AWS-Me-South,Windows Server,Internal Apps,79.5,72.2,1009.64,99.93
+LOG-50019,2026-04-22,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,62.4,59.8,1153.32,99.69
+LOG-50020,2026-05-17,SRV-104,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,77.5,98.0,1030.52,99.75
+LOG-50021,2026-03-01,SRV-104,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,99.0,87.8,505.24,99.64
+LOG-50022,2026-02-14,SRV-101,Production,Azure-UAE,Linux Ubuntu,Core Banking,65.5,88.3,1038.26,99.77
+LOG-50023,2026-11-25,SRV-105,Staging,Riyadh-DC,RedHat Enterprise,Internal Apps,41.1,52.2,636.2,99.24
+LOG-50024,2026-09-07,SRV-118,Testing,AWS-Me-South,Windows Server,Internal Apps,20.9,5.0,350.27,98.69
+LOG-50025,2026-10-03,SRV-109,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,5.5,42.1,423.64,98.67
+LOG-50026,2026-05-07,SRV-112,Production,Riyadh-DC,Windows Server,Cybersecurity,52.3,81.3,1181.97,99.73
+LOG-50027,2026-03-18,SRV-103,Production,AWS-Me-South,Windows Server,Data Engineering,67.4,73.8,554.54,99.65
+LOG-50028,2026-08-12,SRV-109,Staging,Jeddah-DC,Windows Server,Core Banking,41.0,62.1,279.98,99.47
+LOG-50029,2026-04-18,SRV-112,Production,AWS-Me-South,Windows Server,Core Banking,93.2,46.8,1014.76,99.51
+LOG-50030,2026-04-16,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,53.2,85.4,854.08,99.87
+LOG-50031,2026-08-28,SRV-106,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,21.6,46.3,464.11,98.94
+LOG-50032,2026-09-22,SRV-103,Staging,Jeddah-DC,RedHat Enterprise,Cybersecurity,35.8,34.8,446.42,99.9
+LOG-50033,2026-03-04,SRV-101,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,81.9,46.6,1049.59,99.86
+LOG-50034,2026-06-14,SRV-113,Production,Jeddah-DC,Linux Ubuntu,Core Banking,43.8,79.9,600.43,99.95
+LOG-50035,2026-04-10,SRV-104,Production,Riyadh-DC,Windows Server,Internal Apps,86.5,82.4,1090.96,99.65
+LOG-50036,2026-10-12,SRV-101,Production,Jeddah-DC,Windows Server,Internal Apps,28.1,62.4,1146.29,99.71
+LOG-50037,2026-11-16,SRV-106,Production,AWS-Me-South,Windows Server,Cybersecurity,54.0,79.5,1102.06,99.55
+LOG-50038,2026-01-08,SRV-118,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,87.9,50.7,781.56,99.55
+LOG-50039,2026-04-14,SRV-109,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,83.3,97.9,919.14,99.54
+LOG-50040,2026-10-22,SRV-116,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,6.1,38.0,399.74,98.39
+LOG-50041,2026-08-27,SRV-109,Development,Jeddah-DC,RedHat Enterprise,Cybersecurity,9.4,31.2,423.21,99.41
+LOG-50042,2026-11-26,SRV-119,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,2.0,18.9,660.39,97.96
+LOG-50043,2026-11-24,SRV-114,Testing,Azure-UAE,Linux Ubuntu,Cybersecurity,23.8,26.9,374.16,97.98
+LOG-50044,2026-04-14,SRV-113,Production,Azure-UAE,Windows Server,Core Banking,81.6,78.5,738.31,99.78
+LOG-50045,2026-10-28,SRV-105,Production,Riyadh-DC,Linux Ubuntu,Core Banking,75.5,98.0,579.86,99.89
+LOG-50046,2026-01-01,SRV-117,Production,Azure-UAE,Windows Server,Internal Apps,86.0,67.1,1037.62,99.54
+LOG-50047,2026-04-27,SRV-120,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,64.2,98.0,470.78,99.73
+LOG-50048,2026-05-21,SRV-117,Staging,Riyadh-DC,Windows Server,Cybersecurity,21.5,39.1,599.57,99.26
+LOG-50049,2026-10-01,SRV-117,Production,Jeddah-DC,Linux Ubuntu,Core Banking,49.3,79.8,1182.4,99.99
+LOG-50050,2026-09-06,SRV-103,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,13.3,18.0,774.23,97.99
+LOG-50051,2026-07-23,SRV-112,Production,Riyadh-DC,Windows Server,E-Commerce,62.3,61.5,1019.81,99.76
+LOG-50052,2026-06-02,SRV-108,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,44.7,48.4,664.58,99.92
+LOG-50053,2026-06-14,SRV-114,Production,Azure-UAE,Windows Server,Internal Apps,61.6,70.5,1160.47,99.7
+LOG-50054,2026-07-11,SRV-109,Development,AWS-Me-South,Windows Server,E-Commerce,13.2,34.4,739.51,98.14
+LOG-50055,2026-10-03,SRV-113,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,24.9,24.7,351.52,98.88
+LOG-50056,2026-01-31,SRV-117,Testing,Azure-UAE,Linux Ubuntu,Core Banking,2.0,22.2,776.77,98.38
+LOG-50057,2026-01-11,SRV-114,Production,Azure-UAE,Windows Server,Cybersecurity,59.1,68.7,746.68,99.8
+LOG-50058,2026-04-14,SRV-119,Staging,Jeddah-DC,Windows Server,Data Engineering,58.2,42.0,529.14,98.93
+LOG-50059,2026-10-04,SRV-110,Staging,Azure-UAE,Windows Server,Data Engineering,34.4,45.1,622.49,98.83
+LOG-50060,2026-09-22,SRV-119,Production,Jeddah-DC,Windows Server,Data Engineering,93.6,95.5,1010.38,99.93
+LOG-50061,2026-10-10,SRV-114,Staging,AWS-Me-South,Windows Server,Data Engineering,47.5,62.7,559.68,98.61
+LOG-50062,2026-06-24,SRV-101,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,70.8,48.4,998.52,99.79
+LOG-50063,2026-02-17,SRV-115,Production,Riyadh-DC,RedHat Enterprise,Cybersecurity,61.0,94.0,749.63,99.93
+LOG-50064,2026-08-18,SRV-114,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,54.8,70.6,890.43,99.59
+LOG-50065,2026-08-03,SRV-120,Testing,Jeddah-DC,Linux Ubuntu,Internal Apps,12.0,7.4,787.44,98.77
+LOG-50066,2026-05-18,SRV-119,Production,AWS-Me-South,Windows Server,E-Commerce,65.6,54.4,912.32,99.92
+LOG-50067,2026-06-23,SRV-120,Testing,Riyadh-DC,Linux Ubuntu,Core Banking,11.7,33.0,706.84,99.35
+LOG-50068,2026-02-28,SRV-115,Development,Azure-UAE,Linux Ubuntu,Core Banking,26.2,24.3,593.59,98.06
+LOG-50069,2026-08-28,SRV-101,Development,AWS-Me-South,Linux Ubuntu,Cybersecurity,11.6,24.4,654.07,99.19
+LOG-50070,2026-04-03,SRV-120,Production,AWS-Me-South,RedHat Enterprise,Data Engineering,67.8,75.5,1108.5,99.78
+LOG-50071,2026-04-24,SRV-102,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,60.7,27.3,420.21,98.69
+LOG-50072,2026-01-29,SRV-104,Staging,Azure-UAE,RedHat Enterprise,Cybersecurity,21.0,72.4,527.97,99.51
+LOG-50073,2026-01-04,SRV-106,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,13.3,30.4,606.83,98.26
+LOG-50074,2026-12-06,SRV-111,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,2.0,26.8,473.29,97.11
+LOG-50075,2026-10-31,SRV-111,Production,Jeddah-DC,RedHat Enterprise,Core Banking,81.2,74.7,725.43,99.89
+LOG-50076,2026-01-15,SRV-111,Testing,AWS-Me-South,Windows Server,Data Engineering,5.6,15.5,315.28,97.74
+LOG-50077,2026-09-08,SRV-113,Development,Riyadh-DC,Linux Ubuntu,Core Banking,6.2,18.1,843.64,99.62
+LOG-50078,2026-07-17,SRV-108,Staging,Jeddah-DC,Windows Server,Internal Apps,22.3,66.3,525.59,99.87
+LOG-50079,2026-07-17,SRV-105,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,58.5,96.9,569.26,99.74
+LOG-50080,2026-05-01,SRV-110,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,2.4,31.4,509.06,99.07
+LOG-50081,2026-09-20,SRV-118,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,17.5,37.7,752.65,99.87
+LOG-50082,2026-04-14,SRV-105,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,77.1,91.3,937.74,99.6
+LOG-50083,2026-08-18,SRV-110,Testing,Azure-UAE,Windows Server,E-Commerce,17.0,22.8,642.4,97.95
+LOG-50084,2026-03-13,SRV-117,Development,Azure-UAE,Linux Ubuntu,Core Banking,15.6,13.7,612.82,99.66
+LOG-50085,2026-09-02,SRV-118,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,44.6,48.2,930.49,99.79
+LOG-50086,2026-06-13,SRV-112,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,51.0,63.3,1137.65,99.67
+LOG-50087,2026-07-27,SRV-114,Production,Riyadh-DC,Windows Server,Data Engineering,81.9,98.0,1076.32,99.85
+LOG-50088,2026-08-15,SRV-102,Production,AWS-Me-South,Windows Server,Core Banking,39.9,35.2,964.22,99.99
+LOG-50089,2026-12-05,SRV-103,Production,Riyadh-DC,Linux Ubuntu,Core Banking,52.9,37.3,995.03,99.81
+LOG-50090,2026-02-16,SRV-120,Production,Riyadh-DC,Windows Server,Cybersecurity,72.6,59.2,1001.31,99.65
+LOG-50091,2026-05-12,SRV-106,Development,Azure-UAE,RedHat Enterprise,Data Engineering,22.5,33.6,519.82,97.72
+LOG-50092,2026-02-16,SRV-107,Development,Jeddah-DC,Windows Server,Cybersecurity,6.4,36.4,440.86,98.84
+LOG-50093,2026-10-13,SRV-113,Testing,Azure-UAE,Windows Server,Internal Apps,25.0,15.1,647.52,97.19
+LOG-50094,2026-05-30,SRV-114,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,31.8,30.2,262.25,99.53
+LOG-50095,2026-01-22,SRV-116,Production,Jeddah-DC,Windows Server,Cybersecurity,95.5,84.5,973.81,99.72
+LOG-50096,2026-01-24,SRV-114,Testing,Azure-UAE,RedHat Enterprise,Core Banking,14.1,14.1,515.84,97.75
+LOG-50097,2026-08-24,SRV-112,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,28.5,55.9,645.14,99.95
+LOG-50098,2026-09-12,SRV-106,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,5.6,10.5,414.55,98.97
+LOG-50099,2026-04-05,SRV-101,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,51.6,85.8,745.54,99.57
+LOG-50100,2026-07-19,SRV-117,Production,Jeddah-DC,Windows Server,Internal Apps,86.0,98.0,1035.18,99.61
+LOG-50101,2026-10-04,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,60.9,70.6,900.9,99.68
+LOG-50102,2026-01-28,SRV-104,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,12.7,11.7,626.22,98.42
+LOG-50103,2026-01-06,SRV-110,Staging,Azure-UAE,Windows Server,Data Engineering,51.0,39.8,612.09,98.72
+LOG-50104,2026-11-02,SRV-105,Production,Riyadh-DC,Windows Server,Cybersecurity,86.9,61.9,1014.26,99.86
+LOG-50105,2026-08-06,SRV-117,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,13.1,19.3,849.38,98.94
+LOG-50106,2026-07-11,SRV-110,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,99.0,53.0,750.9,99.8
+LOG-50107,2026-03-24,SRV-112,Staging,Riyadh-DC,RedHat Enterprise,Cybersecurity,40.5,45.5,386.99,99.48
+LOG-50108,2026-03-19,SRV-116,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,35.4,23.7,444.27,98.57
+LOG-50109,2026-05-12,SRV-106,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,71.4,96.6,789.89,99.58
+LOG-50110,2026-07-04,SRV-101,Production,Azure-UAE,Windows Server,Internal Apps,98.7,51.8,709.1,99.62
+LOG-50111,2026-05-23,SRV-118,Production,Azure-UAE,Windows Server,Internal Apps,77.9,68.6,1139.44,99.94
+LOG-50112,2026-02-19,SRV-107,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,87.5,78.1,824.13,99.58
+LOG-50113,2026-02-22,SRV-106,Staging,Jeddah-DC,Windows Server,Internal Apps,25.4,32.4,273.51,99.69
+LOG-50114,2026-09-11,SRV-101,Production,Azure-UAE,Windows Server,Internal Apps,84.6,86.0,1052.45,99.94
+LOG-50115,2026-10-08,SRV-109,Production,AWS-Me-South,Windows Server,Core Banking,85.7,80.2,771.26,99.84
+LOG-50116,2026-06-30,SRV-102,Testing,Riyadh-DC,Linux Ubuntu,Core Banking,15.3,25.3,674.18,97.49
+LOG-50117,2026-11-13,SRV-118,Staging,Jeddah-DC,Windows Server,Internal Apps,35.5,47.3,371.55,99.91
+LOG-50118,2026-10-31,SRV-116,Testing,Jeddah-DC,Windows Server,Cybersecurity,12.2,6.4,399.19,98.94
+LOG-50119,2026-10-13,SRV-105,Development,Jeddah-DC,Linux Ubuntu,Cybersecurity,11.1,12.2,635.27,97.93
+LOG-50120,2026-11-13,SRV-114,Testing,AWS-Me-South,Windows Server,Internal Apps,38.8,20.5,645.69,99.41
+LOG-50121,2026-11-06,SRV-120,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,39.3,70.0,604.08,99.26
+LOG-50122,2026-02-10,SRV-116,Development,Azure-UAE,Windows Server,E-Commerce,27.6,14.5,507.61,98.87
+LOG-50123,2026-08-08,SRV-111,Testing,Jeddah-DC,Linux Ubuntu,E-Commerce,2.0,20.4,675.54,99.66
+LOG-50124,2026-10-29,SRV-114,Development,AWS-Me-South,RedHat Enterprise,Data Engineering,5.5,28.9,333.75,99.31
+LOG-50125,2026-04-08,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,56.4,62.6,1140.06,99.97
+LOG-50126,2026-10-20,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,69.1,88.2,464.74,99.84
+LOG-50127,2026-06-16,SRV-101,Production,Riyadh-DC,RedHat Enterprise,Cybersecurity,73.8,88.0,699.15,99.77
+LOG-50128,2026-05-18,SRV-110,Production,Riyadh-DC,Windows Server,E-Commerce,62.0,59.4,1025.75,99.58
+LOG-50129,2026-05-06,SRV-119,Development,Jeddah-DC,Linux Ubuntu,Core Banking,8.7,28.1,495.86,97.74
+LOG-50130,2026-02-22,SRV-120,Development,AWS-Me-South,Linux Ubuntu,Core Banking,12.3,18.3,739.92,98.59
+LOG-50131,2026-03-09,SRV-111,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,31.7,23.3,574.19,98.96
+LOG-50132,2026-10-27,SRV-102,Testing,AWS-Me-South,Windows Server,Internal Apps,29.4,17.7,624.62,99.52
+LOG-50133,2026-05-10,SRV-105,Development,Jeddah-DC,Windows Server,Data Engineering,15.6,19.5,756.19,98.09
+LOG-50134,2026-03-21,SRV-119,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,10.3,21.5,741.71,98.3
+LOG-50135,2026-03-10,SRV-114,Production,AWS-Me-South,Windows Server,Internal Apps,57.3,82.2,641.12,99.97
+LOG-50136,2026-07-16,SRV-107,Testing,Jeddah-DC,Windows Server,Core Banking,24.1,32.4,308.11,97.01
+LOG-50137,2026-03-03,SRV-119,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,49.8,79.6,902.21,99.64
+LOG-50138,2026-05-27,SRV-109,Production,Jeddah-DC,Windows Server,Cybersecurity,55.0,61.1,503.64,99.74
+LOG-50139,2026-11-04,SRV-105,Staging,Riyadh-DC,Windows Server,Core Banking,21.5,49.6,256.18,98.98
+LOG-50140,2026-09-28,SRV-112,Testing,Jeddah-DC,Windows Server,Cybersecurity,2.0,18.4,447.25,97.31
+LOG-50141,2026-03-29,SRV-107,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,21.4,10.5,627.14,99.52
+LOG-50142,2026-02-16,SRV-102,Testing,Azure-UAE,Windows Server,Core Banking,8.9,21.9,365.93,97.07
+LOG-50143,2026-02-22,SRV-105,Staging,Jeddah-DC,RedHat Enterprise,Cybersecurity,65.8,56.8,498.53,99.1
+LOG-50144,2026-05-25,SRV-103,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,15.8,68.5,607.04,99.35
+LOG-50145,2026-03-26,SRV-120,Development,Azure-UAE,Windows Server,Core Banking,13.7,6.9,511.84,99.65
+LOG-50146,2026-01-11,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,38.5,62.5,427.92,99.58
+LOG-50147,2026-07-10,SRV-114,Development,Azure-UAE,Windows Server,Data Engineering,2.0,22.9,750.18,99.77
+LOG-50148,2026-04-07,SRV-115,Staging,Riyadh-DC,Windows Server,E-Commerce,9.0,39.7,502.63,99.72
+LOG-50149,2026-05-03,SRV-112,Testing,Azure-UAE,Windows Server,Internal Apps,18.1,34.7,603.06,99.35
+LOG-50150,2026-08-24,SRV-118,Testing,Jeddah-DC,Windows Server,Core Banking,18.9,22.4,813.44,97.4
+LOG-50151,2026-07-05,SRV-108,Production,AWS-Me-South,RedHat Enterprise,Cybersecurity,64.6,81.4,611.34,99.58
+LOG-50152,2026-06-01,SRV-114,Staging,Riyadh-DC,Windows Server,Core Banking,52.4,69.5,581.29,99.11
+LOG-50153,2026-01-27,SRV-113,Production,Azure-UAE,Linux Ubuntu,Internal Apps,91.6,89.9,552.65,99.82
+LOG-50154,2026-03-18,SRV-104,Testing,Jeddah-DC,RedHat Enterprise,E-Commerce,26.9,17.8,452.19,98.61
+LOG-50155,2026-03-08,SRV-109,Development,Riyadh-DC,Windows Server,Internal Apps,8.7,11.9,790.05,97.37
+LOG-50156,2026-08-21,SRV-101,Production,AWS-Me-South,RedHat Enterprise,E-Commerce,51.3,85.5,1126.66,99.8
+LOG-50157,2026-02-24,SRV-101,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,11.7,5.0,307.59,99.48
+LOG-50158,2026-05-26,SRV-104,Development,AWS-Me-South,Windows Server,Data Engineering,2.0,16.9,682.17,97.47
+LOG-50159,2026-07-13,SRV-114,Development,Jeddah-DC,RedHat Enterprise,Core Banking,2.0,10.7,814.23,99.32
+LOG-50160,2026-07-05,SRV-104,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,46.7,63.9,390.28,99.58
+LOG-50161,2026-09-16,SRV-107,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,73.1,65.5,1112.8,99.78
+LOG-50162,2026-03-22,SRV-103,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,62.4,79.0,853.69,99.82
+LOG-50163,2026-02-20,SRV-102,Staging,Jeddah-DC,Windows Server,Data Engineering,40.4,57.2,412.77,99.3
+LOG-50164,2026-11-19,SRV-109,Production,Riyadh-DC,Windows Server,Core Banking,61.0,98.0,893.18,99.54
+LOG-50165,2026-03-30,SRV-113,Production,AWS-Me-South,Windows Server,Cybersecurity,39.6,55.4,911.61,99.56
+LOG-50166,2026-03-21,SRV-117,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,36.4,44.6,276.26,99.03
+LOG-50167,2026-01-07,SRV-106,Development,AWS-Me-South,Windows Server,Cybersecurity,11.5,27.4,447.24,99.04
+LOG-50168,2026-02-12,SRV-103,Staging,AWS-Me-South,Windows Server,E-Commerce,58.8,35.5,332.51,99.29
+LOG-50169,2026-01-23,SRV-106,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,31.7,11.6,375.54,98.99
+LOG-50170,2026-09-02,SRV-120,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,18.3,20.8,499.9,99.25
+LOG-50171,2026-04-08,SRV-119,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,25.9,61.8,602.59,99.35
+LOG-50172,2026-04-21,SRV-114,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,60.3,75.5,1065.27,99.9
+LOG-50173,2026-03-13,SRV-104,Staging,Jeddah-DC,RedHat Enterprise,Cybersecurity,49.0,31.6,502.61,99.31
+LOG-50174,2026-07-28,SRV-117,Staging,AWS-Me-South,RedHat Enterprise,Data Engineering,48.1,62.3,366.37,99.31
+LOG-50175,2026-08-10,SRV-104,Development,Riyadh-DC,Windows Server,Cybersecurity,10.3,19.6,334.45,98.71
+LOG-50176,2026-07-12,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,40.6,69.9,1073.43,99.63
+LOG-50177,2026-03-05,SRV-109,Production,AWS-Me-South,Windows Server,Core Banking,84.3,76.5,813.45,99.84
+LOG-50178,2026-07-28,SRV-115,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,7.7,43.1,349.16,97.53
+LOG-50179,2026-10-29,SRV-117,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,76.0,65.8,493.4,99.64
+LOG-50180,2026-04-14,SRV-111,Development,Riyadh-DC,Linux Ubuntu,Core Banking,4.5,39.6,527.14,97.0
+LOG-50181,2026-06-13,SRV-103,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,37.0,60.8,549.36,98.79
+LOG-50182,2026-01-26,SRV-109,Staging,AWS-Me-South,Windows Server,Core Banking,60.6,52.7,466.91,99.73
+LOG-50183,2026-08-12,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Core Banking,79.3,72.4,508.3,99.88
+LOG-50184,2026-03-17,SRV-120,Testing,Azure-UAE,Linux Ubuntu,Internal Apps,10.1,29.3,766.07,98.98
+LOG-50185,2026-01-12,SRV-114,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,75.1,96.9,606.79,99.93
+LOG-50186,2026-11-29,SRV-115,Testing,Riyadh-DC,Windows Server,Core Banking,10.7,14.6,371.54,99.49
+LOG-50187,2026-07-27,SRV-110,Development,Riyadh-DC,RedHat Enterprise,E-Commerce,5.2,37.0,312.8,99.8
+LOG-50188,2026-11-03,SRV-119,Testing,Jeddah-DC,Windows Server,Cybersecurity,22.0,33.0,560.23,97.82
+LOG-50189,2026-08-28,SRV-116,Production,Riyadh-DC,RedHat Enterprise,Core Banking,65.5,84.0,1051.66,99.65
+LOG-50190,2026-05-31,SRV-108,Testing,AWS-Me-South,Windows Server,Cybersecurity,6.4,37.8,414.24,97.15
+LOG-50191,2026-04-12,SRV-102,Staging,Azure-UAE,Linux Ubuntu,Data Engineering,78.8,36.2,561.11,98.7
+LOG-50192,2026-03-01,SRV-103,Testing,Jeddah-DC,RedHat Enterprise,Data Engineering,15.0,24.6,419.89,99.55
+LOG-50193,2026-11-19,SRV-102,Development,Azure-UAE,Windows Server,E-Commerce,8.5,23.0,443.24,99.01
+LOG-50194,2026-05-03,SRV-104,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,5.1,11.2,744.52,97.58
+LOG-50195,2026-01-02,SRV-120,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,70.4,63.6,1155.18,99.83
+LOG-50196,2026-02-04,SRV-116,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,58.1,72.0,727.19,99.74
+LOG-50197,2026-02-07,SRV-118,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,80.5,76.4,870.01,99.94
+LOG-50198,2026-02-05,SRV-104,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,89.4,58.8,664.95,99.94
+LOG-50199,2026-10-26,SRV-107,Staging,Jeddah-DC,RedHat Enterprise,Cybersecurity,43.7,54.5,610.34,98.99
+LOG-50200,2026-04-26,SRV-105,Development,Jeddah-DC,RedHat Enterprise,Cybersecurity,8.2,25.5,845.51,99.45
+LOG-50201,2026-06-22,SRV-103,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,63.1,72.8,646.64,99.84
+LOG-50202,2026-08-31,SRV-106,Staging,Azure-UAE,Linux Ubuntu,Core Banking,27.3,54.2,374.59,99.79
+LOG-50203,2026-04-19,SRV-113,Production,Azure-UAE,Windows Server,Internal Apps,82.3,95.6,566.07,99.96
+LOG-50204,2026-06-27,SRV-120,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,29.2,21.4,306.59,99.89
+LOG-50205,2026-06-09,SRV-108,Production,Jeddah-DC,Linux Ubuntu,Core Banking,87.1,84.1,1174.45,99.97
+LOG-50206,2026-03-21,SRV-111,Production,Azure-UAE,Linux Ubuntu,Core Banking,78.7,69.3,875.6,99.6
+LOG-50207,2026-03-27,SRV-109,Staging,Jeddah-DC,Linux Ubuntu,Data Engineering,33.1,36.9,552.45,99.17
+LOG-50208,2026-01-04,SRV-102,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,18.6,16.9,566.72,98.99
+LOG-50209,2026-11-08,SRV-119,Testing,Azure-UAE,Windows Server,Cybersecurity,9.5,27.0,809.55,98.53
+LOG-50210,2026-11-26,SRV-119,Production,Azure-UAE,Linux Ubuntu,Core Banking,40.2,51.6,1190.49,99.82
+LOG-50211,2026-08-10,SRV-106,Testing,Riyadh-DC,Windows Server,Internal Apps,20.7,10.3,484.6,97.54
+LOG-50212,2026-04-10,SRV-118,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,71.7,72.1,574.78,99.55
+LOG-50213,2026-02-10,SRV-110,Production,Jeddah-DC,RedHat Enterprise,Core Banking,86.6,67.9,824.49,99.73
+LOG-50214,2026-07-02,SRV-115,Development,Azure-UAE,Linux Ubuntu,Data Engineering,7.0,16.8,453.18,97.96
+LOG-50215,2026-09-03,SRV-103,Production,Jeddah-DC,RedHat Enterprise,E-Commerce,83.3,97.3,741.49,99.84
+LOG-50216,2026-05-26,SRV-108,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,32.6,42.3,562.61,99.5
+LOG-50217,2026-09-03,SRV-101,Production,Jeddah-DC,Linux Ubuntu,Core Banking,78.8,98.0,451.72,99.93
+LOG-50218,2026-09-05,SRV-107,Production,Riyadh-DC,Windows Server,Cybersecurity,68.0,80.6,564.07,99.69
+LOG-50219,2026-03-10,SRV-108,Production,Jeddah-DC,Windows Server,Data Engineering,59.2,66.1,741.42,99.8
+LOG-50220,2026-12-06,SRV-113,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,68.5,56.0,1044.5,99.93
+LOG-50221,2026-03-24,SRV-103,Development,Jeddah-DC,Windows Server,Core Banking,5.2,31.8,362.04,99.52
+LOG-50222,2026-05-16,SRV-115,Production,AWS-Me-South,Linux Ubuntu,Core Banking,69.3,70.6,932.14,99.54
+LOG-50223,2026-03-09,SRV-120,Production,AWS-Me-South,Windows Server,Core Banking,54.8,82.8,494.24,99.75
+LOG-50224,2026-09-10,SRV-103,Staging,Jeddah-DC,RedHat Enterprise,Internal Apps,48.1,48.3,434.79,99.43
+LOG-50225,2026-09-09,SRV-116,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,67.9,81.1,1065.81,99.65
+LOG-50226,2026-03-18,SRV-113,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,10.2,33.8,737.72,97.43
+LOG-50227,2026-04-05,SRV-118,Staging,Jeddah-DC,Windows Server,Data Engineering,62.7,38.1,413.1,99.68
+LOG-50228,2026-04-30,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,57.1,67.5,919.95,99.7
+LOG-50229,2026-10-04,SRV-111,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,10.2,12.0,753.74,97.56
+LOG-50230,2026-11-26,SRV-109,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,75.9,51.7,871.26,99.85
+LOG-50231,2026-03-01,SRV-105,Staging,Riyadh-DC,Windows Server,Cybersecurity,27.7,46.9,280.16,99.08
+LOG-50232,2026-02-04,SRV-113,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,53.6,98.0,929.82,99.57
+LOG-50233,2026-05-04,SRV-107,Production,Azure-UAE,Linux Ubuntu,Internal Apps,58.6,60.2,579.35,99.98
+LOG-50234,2026-01-26,SRV-109,Production,Riyadh-DC,Windows Server,Core Banking,72.6,77.1,978.96,99.59
+LOG-50235,2026-07-26,SRV-120,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,69.2,70.3,1180.61,99.93
+LOG-50236,2026-11-27,SRV-103,Production,Azure-UAE,RedHat Enterprise,E-Commerce,48.9,69.4,809.02,99.69
+LOG-50237,2026-03-17,SRV-117,Development,AWS-Me-South,Windows Server,Core Banking,20.2,18.3,829.39,98.57
+LOG-50238,2026-10-17,SRV-106,Production,Riyadh-DC,Windows Server,Data Engineering,78.8,75.2,542.5,99.66
+LOG-50239,2026-01-21,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,32.3,39.2,506.54,99.1
+LOG-50240,2026-07-30,SRV-117,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,47.9,45.9,409.03,99.7
+LOG-50241,2026-06-08,SRV-108,Staging,Jeddah-DC,Windows Server,E-Commerce,31.5,71.1,633.56,99.44
+LOG-50242,2026-09-17,SRV-111,Production,Azure-UAE,Linux Ubuntu,E-Commerce,70.0,81.1,509.95,99.84
+LOG-50243,2026-10-13,SRV-108,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,5.8,36.6,438.25,99.74
+LOG-50244,2026-02-17,SRV-109,Production,Riyadh-DC,RedHat Enterprise,Core Banking,74.8,83.0,1104.04,99.8
+LOG-50245,2026-01-28,SRV-119,Development,AWS-Me-South,Windows Server,E-Commerce,18.9,5.8,829.06,98.53
+LOG-50246,2026-01-26,SRV-107,Production,Riyadh-DC,Windows Server,Internal Apps,57.8,83.4,915.19,99.59
+LOG-50247,2026-08-27,SRV-115,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,67.3,68.9,721.3,99.8
+LOG-50248,2026-04-05,SRV-104,Development,AWS-Me-South,Linux Ubuntu,Core Banking,16.1,15.5,707.25,97.31
+LOG-50249,2026-04-13,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,66.8,98.0,991.69,99.94
+LOG-50250,2026-07-05,SRV-105,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,14.3,17.2,599.67,98.66
+LOG-50251,2026-01-30,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,54.8,77.5,495.34,99.93
+LOG-50252,2026-11-07,SRV-102,Production,Riyadh-DC,Linux Ubuntu,Core Banking,58.3,53.8,772.42,99.78
+LOG-50253,2026-02-17,SRV-115,Production,Azure-UAE,Windows Server,Internal Apps,85.4,79.5,835.97,99.67
+LOG-50254,2026-02-17,SRV-114,Production,Jeddah-DC,Windows Server,Cybersecurity,54.8,67.9,848.07,99.54
+LOG-50255,2026-11-13,SRV-118,Staging,AWS-Me-South,Windows Server,Core Banking,42.9,57.0,568.72,99.49
+LOG-50256,2026-05-15,SRV-119,Production,Jeddah-DC,Linux Ubuntu,Core Banking,85.5,71.1,645.67,99.92
+LOG-50257,2026-04-08,SRV-115,Production,Riyadh-DC,Linux Ubuntu,Core Banking,78.5,91.2,988.81,99.6
+LOG-50258,2026-06-22,SRV-118,Production,Azure-UAE,RedHat Enterprise,Data Engineering,64.1,78.2,750.55,99.91
+LOG-50259,2026-08-15,SRV-113,Testing,Riyadh-DC,Windows Server,Cybersecurity,10.1,43.6,598.79,98.33
+LOG-50260,2026-06-17,SRV-105,Testing,AWS-Me-South,Windows Server,Cybersecurity,29.5,8.4,568.73,99.06
+LOG-50261,2026-03-20,SRV-107,Production,AWS-Me-South,RedHat Enterprise,Data Engineering,54.5,79.5,882.14,99.59
+LOG-50262,2026-05-07,SRV-114,Staging,Jeddah-DC,Windows Server,Internal Apps,57.4,52.7,458.76,99.54
+LOG-50263,2026-10-05,SRV-113,Production,Riyadh-DC,Windows Server,E-Commerce,53.9,90.2,834.92,99.51
+LOG-50264,2026-04-01,SRV-114,Development,AWS-Me-South,Windows Server,Internal Apps,14.6,31.6,660.76,97.96
+LOG-50265,2026-04-23,SRV-111,Production,Riyadh-DC,RedHat Enterprise,E-Commerce,53.3,96.5,921.57,99.73
+LOG-50266,2026-01-02,SRV-107,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,25.4,43.0,541.51,99.52
+LOG-50267,2026-11-23,SRV-113,Production,Jeddah-DC,RedHat Enterprise,E-Commerce,66.7,94.4,501.72,99.57
+LOG-50268,2026-02-15,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,71.1,87.5,1188.79,99.76
+LOG-50269,2026-04-07,SRV-111,Production,Jeddah-DC,Linux Ubuntu,Core Banking,69.5,46.1,489.91,99.74
+LOG-50270,2026-09-08,SRV-105,Production,Jeddah-DC,RedHat Enterprise,Core Banking,94.7,59.8,964.06,99.61
+LOG-50271,2026-06-19,SRV-104,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,58.3,68.1,882.77,99.56
+LOG-50272,2026-08-23,SRV-107,Testing,Azure-UAE,Windows Server,Internal Apps,12.5,18.0,365.17,98.72
+LOG-50273,2026-03-21,SRV-107,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,37.4,44.4,487.21,99.69
+LOG-50274,2026-03-29,SRV-103,Production,AWS-Me-South,RedHat Enterprise,Internal Apps,59.9,87.0,1054.1,99.68
+LOG-50275,2026-01-23,SRV-117,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,12.3,27.0,833.76,97.64
+LOG-50276,2026-10-30,SRV-120,Production,Riyadh-DC,Windows Server,Core Banking,78.9,68.0,807.45,99.75
+LOG-50277,2026-11-24,SRV-109,Production,AWS-Me-South,Linux Ubuntu,Core Banking,32.7,78.6,690.98,99.8
+LOG-50278,2026-06-02,SRV-116,Production,Jeddah-DC,Windows Server,E-Commerce,71.0,67.9,1045.46,99.89
+LOG-50279,2026-10-25,SRV-120,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,8.8,23.4,344.21,97.56
+LOG-50280,2026-06-14,SRV-105,Production,Azure-UAE,Linux Ubuntu,Internal Apps,74.3,70.9,825.4,99.7
+LOG-50281,2026-06-09,SRV-118,Staging,Jeddah-DC,Windows Server,Internal Apps,27.3,35.8,631.74,99.02
+LOG-50282,2026-09-30,SRV-114,Staging,Azure-UAE,Linux Ubuntu,Data Engineering,18.6,53.0,623.79,99.26
+LOG-50283,2026-05-31,SRV-112,Development,Jeddah-DC,Windows Server,Internal Apps,6.9,19.9,441.17,97.08
+LOG-50284,2026-11-24,SRV-119,Development,AWS-Me-South,Linux Ubuntu,Cybersecurity,12.0,11.8,309.68,97.54
+LOG-50285,2026-01-10,SRV-106,Production,Azure-UAE,Windows Server,Core Banking,68.3,62.4,629.81,99.63
+LOG-50286,2026-08-04,SRV-107,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,10.1,21.5,622.87,99.17
+LOG-50287,2026-08-12,SRV-119,Testing,Riyadh-DC,RedHat Enterprise,Cybersecurity,10.9,13.1,331.75,97.25
+LOG-50288,2026-06-17,SRV-108,Staging,Azure-UAE,Windows Server,Data Engineering,25.0,59.4,585.44,99.65
+LOG-50289,2026-07-12,SRV-113,Staging,Riyadh-DC,Windows Server,Cybersecurity,50.8,74.5,513.15,99.59
+LOG-50290,2026-07-10,SRV-117,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,50.6,57.0,800.55,99.94
+LOG-50291,2026-03-18,SRV-118,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,75.3,37.9,520.61,99.32
+LOG-50292,2026-04-04,SRV-104,Testing,Jeddah-DC,Windows Server,Data Engineering,8.4,24.1,687.43,97.34
+LOG-50293,2026-08-12,SRV-117,Production,Jeddah-DC,Linux Ubuntu,Core Banking,64.2,76.4,1084.54,99.51
+LOG-50294,2026-07-16,SRV-103,Production,Riyadh-DC,Windows Server,E-Commerce,50.0,86.8,461.63,99.75
+LOG-50295,2026-02-22,SRV-115,Development,Azure-UAE,Windows Server,Cybersecurity,6.7,30.8,435.66,97.15
+LOG-50296,2026-01-08,SRV-107,Development,Jeddah-DC,Windows Server,Cybersecurity,14.2,22.9,639.12,99.56
+LOG-50297,2026-03-15,SRV-103,Testing,Azure-UAE,Linux Ubuntu,Internal Apps,3.7,11.2,318.67,98.94
+LOG-50298,2026-01-15,SRV-112,Development,Azure-UAE,Linux Ubuntu,Cybersecurity,6.7,35.3,333.27,97.48
+LOG-50299,2026-02-19,SRV-103,Development,Azure-UAE,Linux Ubuntu,Internal Apps,19.4,31.3,427.04,99.85
+LOG-50300,2026-04-08,SRV-112,Production,AWS-Me-South,Windows Server,Data Engineering,82.1,81.5,1060.49,99.83
+LOG-50301,2026-08-19,SRV-119,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,45.2,58.6,712.5,99.7
+LOG-50302,2026-06-03,SRV-103,Production,AWS-Me-South,Windows Server,Internal Apps,57.8,98.0,795.32,99.71
+LOG-50303,2026-10-24,SRV-119,Development,Riyadh-DC,Windows Server,Data Engineering,16.0,17.5,315.53,97.97
+LOG-50304,2026-01-18,SRV-115,Production,Riyadh-DC,Windows Server,Data Engineering,73.1,68.2,625.06,99.63
+LOG-50305,2026-06-10,SRV-103,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,34.4,49.6,822.94,99.79
+LOG-50306,2026-07-31,SRV-120,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,76.8,35.7,536.82,98.55
+LOG-50307,2026-08-20,SRV-114,Production,Jeddah-DC,Windows Server,E-Commerce,67.7,98.0,1114.69,99.79
+LOG-50308,2026-08-21,SRV-106,Production,Azure-UAE,Windows Server,Internal Apps,52.7,97.1,1165.17,99.55
+LOG-50309,2026-01-14,SRV-102,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,9.7,26.0,338.81,98.57
+LOG-50310,2026-07-18,SRV-116,Development,Azure-UAE,Linux Ubuntu,Internal Apps,16.8,38.1,332.54,98.51
+LOG-50311,2026-09-29,SRV-102,Development,Azure-UAE,RedHat Enterprise,E-Commerce,3.8,37.8,587.17,99.06
+LOG-50312,2026-08-09,SRV-105,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,52.3,77.0,865.21,99.68
+LOG-50313,2026-08-11,SRV-117,Testing,Riyadh-DC,Linux Ubuntu,Cybersecurity,20.7,5.0,484.3,97.51
+LOG-50314,2026-07-13,SRV-110,Production,Riyadh-DC,RedHat Enterprise,Core Banking,70.0,66.0,1180.54,99.95
+LOG-50315,2026-12-05,SRV-108,Production,AWS-Me-South,Windows Server,Data Engineering,79.3,55.4,619.77,99.88
+LOG-50316,2026-06-12,SRV-107,Production,Jeddah-DC,Windows Server,Data Engineering,43.3,63.7,507.04,99.93
+LOG-50317,2026-05-14,SRV-120,Staging,Riyadh-DC,Linux Ubuntu,Data Engineering,49.0,35.3,322.28,98.59
+LOG-50318,2026-02-16,SRV-102,Testing,Riyadh-DC,Windows Server,E-Commerce,27.9,19.7,606.67,97.14
+LOG-50319,2026-07-31,SRV-107,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,5.9,27.2,826.02,97.65
+LOG-50320,2026-06-04,SRV-116,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,80.4,76.6,637.95,99.65
+LOG-50321,2026-09-01,SRV-120,Production,Jeddah-DC,Windows Server,Cybersecurity,38.8,53.7,1136.87,99.89
+LOG-50322,2026-04-26,SRV-110,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,17.7,21.5,628.65,97.39
+LOG-50323,2026-10-01,SRV-119,Testing,Azure-UAE,Windows Server,Core Banking,29.4,31.7,385.32,98.49
+LOG-50324,2026-11-12,SRV-101,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,10.5,47.7,602.81,98.69
+LOG-50325,2026-05-01,SRV-116,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,14.7,18.0,400.34,98.83
+LOG-50326,2026-07-12,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,52.6,38.5,355.68,99.5
+LOG-50327,2026-02-14,SRV-105,Testing,AWS-Me-South,Windows Server,Cybersecurity,5.2,22.4,367.31,99.62
+LOG-50328,2026-05-13,SRV-112,Production,Azure-UAE,Linux Ubuntu,Internal Apps,83.1,69.0,804.67,99.74
+LOG-50329,2026-02-21,SRV-101,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,7.6,88.2,887.69,99.82
+LOG-50330,2026-11-02,SRV-104,Production,Azure-UAE,Linux Ubuntu,Core Banking,81.0,94.1,886.7,99.89
+LOG-50331,2026-11-27,SRV-119,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,89.3,83.8,708.29,99.8
+LOG-50332,2026-11-06,SRV-114,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,69.9,83.0,782.01,99.7
+LOG-50333,2026-08-10,SRV-109,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,65.4,73.3,730.88,99.6
+LOG-50334,2026-11-26,SRV-110,Production,Riyadh-DC,Linux Ubuntu,Core Banking,72.8,81.8,1159.2,99.51
+LOG-50335,2026-05-14,SRV-118,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,22.7,7.5,502.07,99.28
+LOG-50336,2026-06-15,SRV-116,Development,Riyadh-DC,RedHat Enterprise,Core Banking,2.0,29.9,800.34,98.75
+LOG-50337,2026-08-28,SRV-116,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,45.9,61.7,1077.7,99.64
+LOG-50338,2026-06-13,SRV-105,Production,AWS-Me-South,Linux Ubuntu,Core Banking,39.4,82.8,990.14,99.54
+LOG-50339,2026-05-24,SRV-118,Development,Jeddah-DC,Windows Server,E-Commerce,16.4,12.5,699.34,98.78
+LOG-50340,2026-10-24,SRV-110,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,74.0,87.2,510.51,99.6
+LOG-50341,2026-11-24,SRV-101,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,7.8,5.0,438.5,99.07
+LOG-50342,2026-02-07,SRV-112,Production,Azure-UAE,RedHat Enterprise,Data Engineering,62.5,93.4,482.55,99.63
+LOG-50343,2026-10-30,SRV-102,Staging,Jeddah-DC,Linux Ubuntu,Cybersecurity,41.2,64.2,265.15,98.73
+LOG-50344,2026-07-19,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,99.0,83.2,940.82,99.75
+LOG-50345,2026-08-08,SRV-117,Staging,Jeddah-DC,Windows Server,Core Banking,14.3,53.2,533.09,99.16
+LOG-50346,2026-10-20,SRV-105,Development,Azure-UAE,Linux Ubuntu,Cybersecurity,9.4,24.9,329.14,99.24
+LOG-50347,2026-02-13,SRV-117,Production,Azure-UAE,RedHat Enterprise,Data Engineering,96.7,76.0,485.21,99.73
+LOG-50348,2026-03-08,SRV-118,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,47.4,49.7,1150.34,99.62
+LOG-50349,2026-09-17,SRV-114,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,15.5,5.0,571.18,97.51
+LOG-50350,2026-03-12,SRV-112,Production,Azure-UAE,Windows Server,Cybersecurity,64.0,83.5,1159.77,99.91
+LOG-50351,2026-02-11,SRV-120,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,28.2,79.4,647.27,99.17
+LOG-50352,2026-07-20,SRV-114,Development,AWS-Me-South,Windows Server,Cybersecurity,21.2,19.4,837.56,98.78
+LOG-50353,2026-07-15,SRV-108,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,54.6,65.3,472.89,99.94
+LOG-50354,2026-03-17,SRV-115,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,12.0,19.3,466.87,98.35
+LOG-50355,2026-03-11,SRV-109,Production,AWS-Me-South,Windows Server,Core Banking,69.0,41.2,827.77,100.0
+LOG-50356,2026-04-03,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Core Banking,65.5,75.2,565.09,99.84
+LOG-50357,2026-10-04,SRV-112,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,31.1,67.6,381.09,98.77
+LOG-50358,2026-11-10,SRV-118,Development,AWS-Me-South,RedHat Enterprise,Core Banking,13.1,20.7,313.48,99.74
+LOG-50359,2026-03-11,SRV-116,Production,Azure-UAE,RedHat Enterprise,E-Commerce,70.6,76.8,942.67,99.53
+LOG-50360,2026-04-08,SRV-117,Production,AWS-Me-South,Windows Server,Core Banking,99.0,79.7,747.46,99.99
+LOG-50361,2026-04-02,SRV-112,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,54.6,90.8,603.92,99.77
+LOG-50362,2026-06-29,SRV-116,Production,Jeddah-DC,Linux Ubuntu,Core Banking,69.7,81.8,850.34,99.52
+LOG-50363,2026-11-07,SRV-120,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,45.4,73.3,1076.55,99.79
+LOG-50364,2026-10-29,SRV-114,Production,AWS-Me-South,Linux Ubuntu,Core Banking,71.6,62.7,1100.11,99.56
+LOG-50365,2026-05-06,SRV-115,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,54.1,98.0,460.43,99.79
+LOG-50366,2026-10-22,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,95.3,96.4,937.77,99.51
+LOG-50367,2026-01-16,SRV-104,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,57.4,48.2,522.69,98.6
+LOG-50368,2026-06-20,SRV-105,Development,Azure-UAE,Windows Server,Core Banking,2.0,17.7,551.15,99.13
+LOG-50369,2026-09-02,SRV-112,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,16.3,29.5,599.27,98.27
+LOG-50370,2026-07-09,SRV-120,Staging,Jeddah-DC,Windows Server,E-Commerce,16.4,31.0,547.01,98.94
+LOG-50371,2026-03-30,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,90.8,44.5,908.87,99.89
+LOG-50372,2026-06-19,SRV-118,Testing,Riyadh-DC,Linux Ubuntu,E-Commerce,10.6,28.9,684.24,97.84
+LOG-50373,2026-06-02,SRV-114,Production,Azure-UAE,Linux Ubuntu,E-Commerce,99.0,47.8,487.69,99.73
+LOG-50374,2026-05-02,SRV-103,Testing,Jeddah-DC,Windows Server,E-Commerce,8.7,24.3,843.99,99.43
+LOG-50375,2026-04-26,SRV-110,Production,Azure-UAE,Linux Ubuntu,Data Engineering,81.7,89.7,727.01,99.85
+LOG-50376,2026-01-29,SRV-113,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,73.9,83.3,1039.35,99.68
+LOG-50377,2026-04-06,SRV-109,Production,Azure-UAE,Linux Ubuntu,Internal Apps,85.6,70.9,861.66,99.73
+LOG-50378,2026-11-22,SRV-120,Production,Azure-UAE,Linux Ubuntu,Internal Apps,41.3,98.0,919.08,99.56
+LOG-50379,2026-03-08,SRV-115,Production,Jeddah-DC,Windows Server,Internal Apps,76.7,61.7,912.91,99.58
+LOG-50380,2026-05-06,SRV-119,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,42.0,40.2,312.2,99.2
+LOG-50381,2026-03-24,SRV-109,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,30.3,30.5,312.03,99.35
+LOG-50382,2026-03-30,SRV-108,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,64.3,95.8,891.94,99.94
+LOG-50383,2026-03-20,SRV-114,Staging,AWS-Me-South,Windows Server,Cybersecurity,56.3,27.8,641.9,98.85
+LOG-50384,2026-05-23,SRV-106,Development,Riyadh-DC,RedHat Enterprise,Internal Apps,2.0,9.0,336.08,98.78
+LOG-50385,2026-07-01,SRV-109,Production,AWS-Me-South,Windows Server,E-Commerce,36.0,87.8,796.65,99.97
+LOG-50386,2026-10-30,SRV-111,Production,Azure-UAE,Windows Server,E-Commerce,98.7,82.4,625.91,99.73
+LOG-50387,2026-01-15,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,72.0,75.5,891.54,99.64
+LOG-50388,2026-10-11,SRV-107,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,30.6,43.2,320.14,98.77
+LOG-50389,2026-11-21,SRV-105,Production,AWS-Me-South,Windows Server,Core Banking,73.1,75.8,680.32,99.87
+LOG-50390,2026-10-05,SRV-108,Production,AWS-Me-South,Windows Server,Data Engineering,71.4,74.5,790.17,99.57
+LOG-50391,2026-06-16,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,25.8,39.3,502.26,99.92
+LOG-50392,2026-07-27,SRV-106,Production,Azure-UAE,Linux Ubuntu,Core Banking,95.5,67.2,457.38,99.91
+LOG-50393,2026-11-09,SRV-117,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,44.5,45.4,608.54,98.58
+LOG-50394,2026-11-18,SRV-106,Production,Azure-UAE,Linux Ubuntu,Data Engineering,57.6,59.2,709.58,99.81
+LOG-50395,2026-08-10,SRV-104,Development,AWS-Me-South,RedHat Enterprise,E-Commerce,28.8,22.6,353.25,97.13
+LOG-50396,2026-06-15,SRV-103,Production,Azure-UAE,RedHat Enterprise,E-Commerce,27.6,76.7,776.63,99.95
+LOG-50397,2026-03-29,SRV-115,Staging,Jeddah-DC,Windows Server,Data Engineering,91.6,49.2,365.7,99.11
+LOG-50398,2026-06-03,SRV-110,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,6.7,29.1,384.59,98.11
+LOG-50399,2026-10-14,SRV-105,Development,Jeddah-DC,Windows Server,E-Commerce,9.0,18.8,625.36,98.4
+LOG-50400,2026-10-25,SRV-117,Staging,AWS-Me-South,Windows Server,Core Banking,43.6,78.3,253.42,98.57
+LOG-50401,2026-07-20,SRV-108,Production,Riyadh-DC,Windows Server,Cybersecurity,37.2,71.7,937.33,99.97
+LOG-50402,2026-10-29,SRV-118,Development,Azure-UAE,Windows Server,E-Commerce,8.4,12.8,739.24,99.49
+LOG-50403,2026-10-10,SRV-108,Production,Jeddah-DC,Windows Server,E-Commerce,96.2,87.5,1175.56,99.72
+LOG-50404,2026-08-04,SRV-114,Testing,Jeddah-DC,RedHat Enterprise,Data Engineering,9.9,22.8,558.06,98.64
+LOG-50405,2026-03-07,SRV-120,Development,Riyadh-DC,Linux Ubuntu,Core Banking,2.0,37.9,364.33,97.91
+LOG-50406,2026-11-13,SRV-115,Development,Jeddah-DC,RedHat Enterprise,Internal Apps,17.7,15.8,621.97,97.35
+LOG-50407,2026-09-09,SRV-102,Development,AWS-Me-South,Linux Ubuntu,Core Banking,24.0,31.5,759.7,97.52
+LOG-50408,2026-03-12,SRV-104,Production,Riyadh-DC,Windows Server,Internal Apps,69.7,56.1,1039.59,99.62
+LOG-50409,2026-06-11,SRV-113,Staging,Riyadh-DC,Windows Server,Data Engineering,64.0,67.2,562.29,99.75
+LOG-50410,2026-11-12,SRV-118,Development,Jeddah-DC,RedHat Enterprise,Cybersecurity,4.3,32.1,371.26,99.28
+LOG-50411,2026-06-06,SRV-110,Staging,Jeddah-DC,Windows Server,Core Banking,31.3,38.8,351.45,99.99
+LOG-50412,2026-05-25,SRV-107,Production,Azure-UAE,Windows Server,Internal Apps,62.9,86.0,1069.67,99.97
+LOG-50413,2026-02-19,SRV-108,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,23.5,22.8,759.2,98.27
+LOG-50414,2026-06-19,SRV-113,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,77.8,51.6,917.14,99.75
+LOG-50415,2026-01-12,SRV-114,Production,Azure-UAE,Linux Ubuntu,Data Engineering,62.6,62.3,1034.33,99.89
+LOG-50416,2026-05-24,SRV-103,Production,Azure-UAE,RedHat Enterprise,Cybersecurity,32.1,63.5,1192.89,99.97
+LOG-50417,2026-04-02,SRV-107,Testing,Jeddah-DC,Windows Server,Internal Apps,2.0,32.4,526.73,97.81
+LOG-50418,2026-01-20,SRV-107,Staging,Azure-UAE,RedHat Enterprise,Internal Apps,50.8,45.5,441.17,99.96
+LOG-50419,2026-07-25,SRV-118,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,64.1,57.1,854.32,99.51
+LOG-50420,2026-04-23,SRV-105,Development,Riyadh-DC,Windows Server,Core Banking,18.7,5.0,640.89,99.19
+LOG-50421,2026-08-04,SRV-111,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,50.8,97.8,581.49,99.74
+LOG-50422,2026-10-12,SRV-111,Development,Azure-UAE,Linux Ubuntu,Internal Apps,3.0,26.9,812.86,99.17
+LOG-50423,2026-03-12,SRV-110,Production,Riyadh-DC,Windows Server,Internal Apps,47.8,59.5,654.59,99.54
+LOG-50424,2026-05-14,SRV-118,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,20.6,24.5,446.03,98.68
+LOG-50425,2026-09-17,SRV-117,Production,Azure-UAE,Linux Ubuntu,Data Engineering,69.2,72.5,479.81,99.88
+LOG-50426,2026-04-16,SRV-108,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,23.4,13.8,685.69,99.77
+LOG-50427,2026-09-13,SRV-118,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,86.7,98.0,457.48,99.69
+LOG-50428,2026-01-27,SRV-118,Testing,Jeddah-DC,Windows Server,Data Engineering,13.1,25.1,358.85,99.65
+LOG-50429,2026-08-13,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Core Banking,59.6,44.0,688.75,100.0
+LOG-50430,2026-11-14,SRV-108,Production,Riyadh-DC,Windows Server,Core Banking,57.1,72.3,711.29,99.77
+LOG-50431,2026-08-04,SRV-110,Development,AWS-Me-South,Windows Server,Core Banking,10.4,31.6,324.48,98.4
+LOG-50432,2026-04-06,SRV-117,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,86.1,84.5,748.4,99.71
+LOG-50433,2026-11-12,SRV-111,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,64.2,86.4,1007.31,99.6
+LOG-50434,2026-10-13,SRV-112,Testing,AWS-Me-South,Linux Ubuntu,E-Commerce,16.0,7.8,382.89,98.5
+LOG-50435,2026-06-09,SRV-111,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,58.2,84.7,547.47,99.94
+LOG-50436,2026-03-30,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,99.0,80.5,462.19,99.86
+LOG-50437,2026-02-27,SRV-114,Production,Jeddah-DC,Windows Server,Cybersecurity,16.2,77.7,1015.64,99.96
+LOG-50438,2026-11-15,SRV-114,Production,AWS-Me-South,Windows Server,Cybersecurity,51.5,80.8,718.65,99.7
+LOG-50439,2026-06-09,SRV-105,Production,Azure-UAE,Linux Ubuntu,Internal Apps,55.1,71.8,1051.71,99.73
+LOG-50440,2026-02-05,SRV-108,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,20.1,15.3,421.03,99.24
+LOG-50441,2026-09-07,SRV-115,Testing,Jeddah-DC,Windows Server,Core Banking,22.3,12.8,609.51,98.82
+LOG-50442,2026-08-25,SRV-112,Production,Riyadh-DC,Windows Server,Data Engineering,73.9,71.1,614.82,99.55
+LOG-50443,2026-06-28,SRV-114,Production,AWS-Me-South,RedHat Enterprise,E-Commerce,75.9,67.0,1003.76,99.68
+LOG-50444,2026-10-06,SRV-106,Production,Riyadh-DC,Windows Server,Data Engineering,66.2,43.6,900.18,99.65
+LOG-50445,2026-01-31,SRV-112,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,34.7,53.7,302.11,99.83
+LOG-50446,2026-04-08,SRV-117,Production,Riyadh-DC,Windows Server,Core Banking,67.7,87.6,1158.01,99.77
+LOG-50447,2026-11-04,SRV-119,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,2.0,22.2,453.05,98.15
+LOG-50448,2026-04-15,SRV-101,Production,Jeddah-DC,Windows Server,Internal Apps,63.3,90.7,651.33,99.5
+LOG-50449,2026-02-08,SRV-119,Staging,Azure-UAE,Windows Server,Internal Apps,53.8,56.6,486.78,98.64
+LOG-50450,2026-10-12,SRV-120,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,3.7,16.2,538.9,98.78
+LOG-50451,2026-09-18,SRV-112,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,43.8,21.2,396.2,98.79
+LOG-50452,2026-01-01,SRV-101,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,61.0,78.5,893.83,99.5
+LOG-50453,2026-09-10,SRV-113,Testing,Azure-UAE,RedHat Enterprise,Cybersecurity,4.1,26.4,711.22,97.52
+LOG-50454,2026-09-21,SRV-117,Production,Jeddah-DC,RedHat Enterprise,Core Banking,34.9,67.4,754.65,99.96
+LOG-50455,2026-04-12,SRV-120,Staging,Jeddah-DC,Linux Ubuntu,Data Engineering,19.3,67.0,572.02,99.0
+LOG-50456,2026-11-29,SRV-116,Testing,Jeddah-DC,Linux Ubuntu,Internal Apps,21.7,26.7,354.31,99.09
+LOG-50457,2026-08-15,SRV-115,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,80.4,52.3,454.54,99.64
+LOG-50458,2026-09-17,SRV-105,Production,Jeddah-DC,RedHat Enterprise,E-Commerce,48.9,54.7,1127.54,99.91
+LOG-50459,2026-06-10,SRV-120,Production,Riyadh-DC,Windows Server,Internal Apps,54.6,95.8,981.89,99.98
+LOG-50460,2026-09-21,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,41.2,51.6,878.4,99.98
+LOG-50461,2026-03-08,SRV-108,Testing,Azure-UAE,Linux Ubuntu,Cybersecurity,2.3,14.3,743.86,97.48
+LOG-50462,2026-09-23,SRV-103,Staging,AWS-Me-South,Windows Server,Cybersecurity,36.0,67.0,515.84,99.91
+LOG-50463,2026-09-19,SRV-106,Development,AWS-Me-South,Linux Ubuntu,Cybersecurity,5.9,6.0,805.99,99.39
+LOG-50464,2026-10-10,SRV-109,Production,Azure-UAE,Windows Server,E-Commerce,59.3,36.2,989.54,99.71
+LOG-50465,2026-03-08,SRV-105,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,87.3,81.5,1100.68,99.71
+LOG-50466,2026-05-31,SRV-118,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,76.6,59.4,1160.0,99.9
+LOG-50467,2026-06-25,SRV-104,Production,Azure-UAE,RedHat Enterprise,E-Commerce,83.0,75.3,705.85,99.53
+LOG-50468,2026-06-05,SRV-103,Production,Jeddah-DC,Linux Ubuntu,Core Banking,67.8,66.9,533.27,99.64
+LOG-50469,2026-10-30,SRV-108,Testing,Azure-UAE,Linux Ubuntu,Internal Apps,5.9,26.1,797.56,99.05
+LOG-50470,2026-09-28,SRV-101,Testing,AWS-Me-South,Windows Server,Internal Apps,2.0,16.4,547.75,98.81
+LOG-50471,2026-11-05,SRV-113,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,68.8,70.2,973.86,99.96
+LOG-50472,2026-02-24,SRV-115,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,2.0,28.3,510.95,99.15
+LOG-50473,2026-05-12,SRV-107,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,45.1,65.1,504.42,99.52
+LOG-50474,2026-06-14,SRV-115,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,8.3,33.9,790.32,99.55
+LOG-50475,2026-03-05,SRV-113,Staging,Azure-UAE,Windows Server,Cybersecurity,33.4,43.5,616.01,99.19
+LOG-50476,2026-02-11,SRV-118,Production,Azure-UAE,Linux Ubuntu,Data Engineering,65.7,64.7,1194.38,99.66
+LOG-50477,2026-10-21,SRV-119,Development,AWS-Me-South,Windows Server,Data Engineering,9.1,13.5,621.32,97.49
+LOG-50478,2026-06-23,SRV-101,Staging,Azure-UAE,RedHat Enterprise,E-Commerce,42.6,29.5,278.4,99.19
+LOG-50479,2026-02-17,SRV-105,Development,AWS-Me-South,Windows Server,Data Engineering,2.0,18.1,630.29,99.7
+LOG-50480,2026-05-01,SRV-107,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,84.4,42.8,551.78,99.79
+LOG-50481,2026-10-04,SRV-111,Production,Riyadh-DC,Windows Server,E-Commerce,25.1,98.0,687.88,99.83
+LOG-50482,2026-09-23,SRV-104,Staging,Riyadh-DC,Windows Server,Cybersecurity,20.6,41.4,632.92,99.76
+LOG-50483,2026-08-04,SRV-104,Staging,AWS-Me-South,Windows Server,Cybersecurity,29.8,49.9,495.35,99.8
+LOG-50484,2026-01-14,SRV-101,Development,Jeddah-DC,Windows Server,Core Banking,8.1,17.0,700.0,97.09
+LOG-50485,2026-04-06,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,62.3,81.3,611.37,99.63
+LOG-50486,2026-09-30,SRV-116,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,8.5,31.6,529.51,98.37
+LOG-50487,2026-02-08,SRV-116,Staging,Riyadh-DC,RedHat Enterprise,Data Engineering,12.1,51.4,576.7,99.07
+LOG-50488,2026-05-05,SRV-109,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,31.4,80.9,1121.04,99.65
+LOG-50489,2026-11-25,SRV-105,Staging,Jeddah-DC,Linux Ubuntu,E-Commerce,35.7,70.1,334.48,100.0
+LOG-50490,2026-11-13,SRV-117,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,11.4,39.4,469.63,99.19
+LOG-50491,2026-07-26,SRV-120,Staging,Jeddah-DC,Linux Ubuntu,Data Engineering,40.4,34.4,367.3,99.96
+LOG-50492,2026-04-28,SRV-118,Development,Jeddah-DC,Windows Server,Internal Apps,23.3,16.3,735.46,98.34
+LOG-50493,2026-02-23,SRV-120,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,44.3,42.1,874.75,99.71
+LOG-50494,2026-06-26,SRV-112,Development,Riyadh-DC,Windows Server,Core Banking,21.7,19.2,618.15,98.05
+LOG-50495,2026-12-06,SRV-113,Staging,AWS-Me-South,RedHat Enterprise,E-Commerce,24.2,55.1,494.73,99.11
+LOG-50496,2026-10-25,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Core Banking,71.2,98.0,542.01,99.72
+LOG-50497,2026-08-01,SRV-119,Production,Jeddah-DC,RedHat Enterprise,E-Commerce,80.2,81.6,715.52,99.87
+LOG-50498,2026-11-08,SRV-103,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,45.2,32.2,446.7,99.24
+LOG-50499,2026-04-19,SRV-108,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,96.3,36.6,570.82,99.93
+LOG-50500,2026-07-18,SRV-108,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,62.7,77.5,624.81,99.52
+LOG-50501,2026-03-28,SRV-101,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,69.8,62.2,1149.28,99.82
+LOG-50502,2026-06-25,SRV-108,Development,Azure-UAE,RedHat Enterprise,Data Engineering,7.0,14.7,347.98,97.98
+LOG-50503,2026-10-23,SRV-115,Development,Jeddah-DC,Windows Server,E-Commerce,2.0,5.0,354.14,97.9
+LOG-50504,2026-02-23,SRV-116,Development,Jeddah-DC,Linux Ubuntu,Cybersecurity,23.3,15.7,539.76,97.39
+LOG-50505,2026-09-19,SRV-111,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,92.1,54.0,969.94,99.88
+LOG-50506,2026-08-05,SRV-111,Staging,AWS-Me-South,Windows Server,Core Banking,53.9,40.5,386.1,98.52
+LOG-50507,2026-11-11,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Core Banking,58.5,56.0,590.02,99.86
+LOG-50508,2026-03-12,SRV-105,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,62.7,60.8,526.31,99.58
+LOG-50509,2026-05-14,SRV-103,Testing,Jeddah-DC,Windows Server,Core Banking,12.7,24.7,718.37,99.32
+LOG-50510,2026-12-05,SRV-112,Production,Azure-UAE,Linux Ubuntu,Internal Apps,84.6,63.9,687.79,99.91
+LOG-50511,2026-09-22,SRV-111,Production,Jeddah-DC,Windows Server,Internal Apps,80.2,94.0,742.04,99.91
+LOG-50512,2026-08-24,SRV-116,Staging,Azure-UAE,Linux Ubuntu,E-Commerce,23.6,47.9,418.31,99.57
+LOG-50513,2026-06-23,SRV-110,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,10.4,26.9,499.94,99.51
+LOG-50514,2026-04-22,SRV-115,Production,Jeddah-DC,Windows Server,E-Commerce,82.0,71.0,938.15,99.83
+LOG-50515,2026-08-02,SRV-118,Development,AWS-Me-South,RedHat Enterprise,Cybersecurity,16.4,18.2,818.57,99.66
+LOG-50516,2026-03-04,SRV-103,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,64.7,90.4,1104.34,99.64
+LOG-50517,2026-10-22,SRV-110,Testing,AWS-Me-South,Linux Ubuntu,Cybersecurity,5.5,9.1,673.13,97.79
+LOG-50518,2026-08-22,SRV-107,Production,AWS-Me-South,RedHat Enterprise,Core Banking,52.7,76.2,1023.05,99.56
+LOG-50519,2026-09-06,SRV-103,Development,Azure-UAE,RedHat Enterprise,Core Banking,19.3,16.3,323.83,98.37
+LOG-50520,2026-09-09,SRV-103,Development,Azure-UAE,RedHat Enterprise,Cybersecurity,15.0,16.5,639.06,98.13
+LOG-50521,2026-03-22,SRV-119,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,76.9,79.3,1181.52,99.65
+LOG-50522,2026-09-30,SRV-118,Development,Riyadh-DC,Linux Ubuntu,Internal Apps,6.3,19.8,368.36,98.3
+LOG-50523,2026-02-07,SRV-103,Production,Azure-UAE,RedHat Enterprise,Cybersecurity,81.0,76.9,954.31,99.9
+LOG-50524,2026-02-28,SRV-120,Staging,Azure-UAE,Linux Ubuntu,Data Engineering,43.8,25.5,409.47,98.93
+LOG-50525,2026-10-24,SRV-119,Staging,Jeddah-DC,Linux Ubuntu,Data Engineering,68.6,42.9,612.37,98.51
+LOG-50526,2026-07-20,SRV-104,Staging,Azure-UAE,Linux Ubuntu,Core Banking,39.0,74.2,514.12,98.56
+LOG-50527,2026-03-14,SRV-106,Production,Azure-UAE,Windows Server,Data Engineering,74.7,71.6,629.41,99.9
+LOG-50528,2026-05-31,SRV-111,Staging,Azure-UAE,Windows Server,Data Engineering,79.6,38.9,583.48,98.85
+LOG-50529,2026-04-13,SRV-119,Testing,Riyadh-DC,Linux Ubuntu,Core Banking,17.7,12.4,314.88,99.42
+LOG-50530,2026-06-23,SRV-112,Staging,Jeddah-DC,Windows Server,E-Commerce,47.1,43.1,313.75,99.78
+LOG-50531,2026-05-25,SRV-110,Development,Riyadh-DC,Windows Server,E-Commerce,6.5,25.1,345.54,97.92
+LOG-50532,2026-01-18,SRV-103,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,47.6,83.7,531.0,99.78
+LOG-50533,2026-01-16,SRV-117,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,73.9,63.6,1146.29,99.55
+LOG-50534,2026-05-27,SRV-109,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,89.0,86.0,747.84,99.5
+LOG-50535,2026-06-15,SRV-110,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,59.0,73.4,573.18,99.86
+LOG-50536,2026-02-18,SRV-101,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,38.9,53.1,540.01,99.44
+LOG-50537,2026-05-11,SRV-115,Testing,Azure-UAE,Windows Server,E-Commerce,17.7,27.1,536.22,98.82
+LOG-50538,2026-06-09,SRV-109,Development,Jeddah-DC,Windows Server,E-Commerce,2.0,19.6,815.37,97.06
+LOG-50539,2026-11-03,SRV-120,Production,Jeddah-DC,Windows Server,E-Commerce,72.2,52.1,511.05,99.8
+LOG-50540,2026-07-26,SRV-116,Production,Azure-UAE,Linux Ubuntu,Core Banking,75.0,55.4,800.43,99.5
+LOG-50541,2026-11-23,SRV-105,Production,Jeddah-DC,Windows Server,Cybersecurity,88.1,84.8,693.89,99.7
+LOG-50542,2026-03-02,SRV-105,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,29.3,30.5,342.91,99.75
+LOG-50543,2026-07-10,SRV-116,Development,AWS-Me-South,Windows Server,E-Commerce,12.9,27.4,506.75,97.96
+LOG-50544,2026-03-11,SRV-103,Production,Azure-UAE,Windows Server,Cybersecurity,68.1,56.9,1113.88,99.62
+LOG-50545,2026-02-04,SRV-111,Staging,Jeddah-DC,Linux Ubuntu,E-Commerce,57.5,41.2,530.68,99.31
+LOG-50546,2026-08-12,SRV-103,Production,Azure-UAE,Windows Server,E-Commerce,55.5,67.0,492.45,99.86
+LOG-50547,2026-11-11,SRV-111,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,13.5,17.3,559.63,99.38
+LOG-50548,2026-01-05,SRV-118,Testing,Azure-UAE,Windows Server,Cybersecurity,6.7,23.0,399.25,99.71
+LOG-50549,2026-11-23,SRV-109,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,71.0,58.3,561.0,99.79
+LOG-50550,2026-01-19,SRV-105,Production,AWS-Me-South,Windows Server,Core Banking,58.8,53.0,1078.74,99.95
+LOG-50551,2026-03-08,SRV-115,Testing,AWS-Me-South,Windows Server,E-Commerce,5.1,17.5,601.86,97.89
+LOG-50552,2026-04-30,SRV-120,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,17.1,37.8,834.39,99.84
+LOG-50553,2026-10-07,SRV-114,Production,Azure-UAE,Linux Ubuntu,Core Banking,79.5,80.0,600.84,99.98
+LOG-50554,2026-08-04,SRV-104,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,38.7,80.3,1192.59,99.54
+LOG-50555,2026-02-15,SRV-115,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,5.9,13.0,699.25,98.07
+LOG-50556,2026-08-18,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,68.9,82.7,1132.24,99.84
+LOG-50557,2026-09-02,SRV-112,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,14.9,26.3,703.61,98.85
+LOG-50558,2026-07-12,SRV-113,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,72.2,81.4,1146.19,99.51
+LOG-50559,2026-09-20,SRV-110,Production,Azure-UAE,Linux Ubuntu,E-Commerce,66.5,82.5,629.87,99.78
+LOG-50560,2026-10-23,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,68.0,63.6,479.86,99.64
+LOG-50561,2026-01-30,SRV-117,Testing,Jeddah-DC,Linux Ubuntu,Cybersecurity,2.0,20.7,666.8,98.4
+LOG-50562,2026-07-08,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,57.0,69.6,975.31,99.51
+LOG-50563,2026-01-19,SRV-120,Development,Riyadh-DC,Linux Ubuntu,Core Banking,10.5,17.1,395.51,98.39
+LOG-50564,2026-03-01,SRV-112,Staging,Jeddah-DC,Windows Server,Data Engineering,57.0,55.1,344.6,99.65
+LOG-50565,2026-03-06,SRV-114,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,71.8,60.2,1126.06,99.6
+LOG-50566,2026-11-12,SRV-105,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,2.7,5.0,314.17,97.56
+LOG-50567,2026-03-07,SRV-120,Testing,Azure-UAE,RedHat Enterprise,Data Engineering,11.2,30.5,753.34,98.38
+LOG-50568,2026-09-24,SRV-103,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,67.3,43.3,615.99,98.76
+LOG-50569,2026-08-03,SRV-107,Production,Jeddah-DC,Windows Server,Cybersecurity,43.3,81.4,1144.65,99.92
+LOG-50570,2026-11-19,SRV-110,Production,Jeddah-DC,Windows Server,Internal Apps,55.5,56.8,1196.48,99.83
+LOG-50571,2026-02-08,SRV-118,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,71.7,92.9,542.43,99.67
+LOG-50572,2026-11-29,SRV-104,Production,Riyadh-DC,Linux Ubuntu,Core Banking,60.6,79.8,910.06,99.91
+LOG-50573,2026-03-21,SRV-102,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,5.6,26.2,404.11,99.7
+LOG-50574,2026-11-18,SRV-111,Staging,AWS-Me-South,Windows Server,Core Banking,67.0,72.7,596.37,98.92
+LOG-50575,2026-02-23,SRV-102,Production,Azure-UAE,Linux Ubuntu,Core Banking,64.4,63.2,967.0,99.68
+LOG-50576,2026-01-05,SRV-108,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,27.9,44.6,318.97,99.86
+LOG-50577,2026-08-23,SRV-101,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,91.9,57.2,634.96,99.97
+LOG-50578,2026-02-09,SRV-110,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,73.3,58.0,881.42,99.89
+LOG-50579,2026-09-15,SRV-102,Testing,Azure-UAE,Windows Server,Internal Apps,10.6,25.6,490.16,97.61
+LOG-50580,2026-09-19,SRV-119,Staging,Jeddah-DC,Windows Server,Internal Apps,38.9,61.7,559.68,98.52
+LOG-50581,2026-07-15,SRV-114,Testing,Azure-UAE,RedHat Enterprise,E-Commerce,13.7,26.8,535.28,97.1
+LOG-50582,2026-02-20,SRV-118,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,51.0,84.0,1084.71,99.86
+LOG-50583,2026-11-12,SRV-108,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,94.6,65.2,903.06,99.6
+LOG-50584,2026-01-03,SRV-112,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,11.3,15.0,343.26,97.95
+LOG-50585,2026-04-02,SRV-102,Staging,Jeddah-DC,Linux Ubuntu,E-Commerce,51.2,28.3,605.98,98.85
+LOG-50586,2026-04-26,SRV-109,Production,Riyadh-DC,Windows Server,E-Commerce,75.5,85.2,556.71,99.69
+LOG-50587,2026-01-15,SRV-116,Production,Jeddah-DC,RedHat Enterprise,Core Banking,64.9,72.8,563.34,99.78
+LOG-50588,2026-09-26,SRV-117,Staging,Azure-UAE,RedHat Enterprise,Internal Apps,42.0,39.5,339.44,99.42
+LOG-50589,2026-11-21,SRV-106,Testing,Jeddah-DC,Windows Server,Cybersecurity,6.6,18.8,839.56,99.78
+LOG-50590,2026-01-14,SRV-103,Staging,AWS-Me-South,Windows Server,Core Banking,68.3,52.6,314.61,98.63
+LOG-50591,2026-05-27,SRV-104,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,13.2,10.3,472.51,99.52
+LOG-50592,2026-01-05,SRV-114,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,18.7,19.6,453.67,99.55
+LOG-50593,2026-05-31,SRV-101,Development,Azure-UAE,RedHat Enterprise,Core Banking,12.8,22.6,573.83,97.95
+LOG-50594,2026-09-21,SRV-106,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,44.2,79.8,745.59,99.75
+LOG-50595,2026-08-23,SRV-116,Production,Riyadh-DC,Linux Ubuntu,Core Banking,88.3,95.0,752.75,99.5
+LOG-50596,2026-09-16,SRV-117,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,45.8,30.9,335.34,99.77
+LOG-50597,2026-03-25,SRV-118,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,28.9,55.0,442.58,99.29
+LOG-50598,2026-10-03,SRV-118,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,2.0,14.5,650.57,97.88
+LOG-50599,2026-07-16,SRV-116,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,36.4,66.5,1006.63,99.96
+LOG-50600,2026-09-10,SRV-112,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,4.7,29.4,713.25,97.17
+LOG-50601,2026-03-31,SRV-108,Staging,Riyadh-DC,Windows Server,Internal Apps,8.8,71.9,562.67,99.85
+LOG-50602,2026-05-25,SRV-118,Production,Azure-UAE,Linux Ubuntu,Internal Apps,82.0,65.3,988.92,99.53
+LOG-50603,2026-05-10,SRV-104,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,21.9,54.6,363.61,99.76
+LOG-50604,2026-09-01,SRV-112,Production,Azure-UAE,Linux Ubuntu,Data Engineering,48.8,61.7,804.23,99.76
+LOG-50605,2026-01-03,SRV-120,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,29.4,47.4,538.49,99.19
+LOG-50606,2026-03-15,SRV-108,Testing,Azure-UAE,Windows Server,Core Banking,15.5,28.0,788.49,99.67
+LOG-50607,2026-04-12,SRV-109,Testing,Riyadh-DC,Windows Server,Core Banking,15.7,23.5,569.52,98.74
+LOG-50608,2026-01-25,SRV-112,Production,Jeddah-DC,Windows Server,Internal Apps,81.8,75.4,580.5,99.72
+LOG-50609,2026-03-26,SRV-105,Production,Azure-UAE,Linux Ubuntu,Internal Apps,71.0,84.8,1073.47,99.64
+LOG-50610,2026-05-26,SRV-103,Development,Azure-UAE,Linux Ubuntu,E-Commerce,9.7,9.0,463.34,99.52
+LOG-50611,2026-10-05,SRV-117,Production,Jeddah-DC,RedHat Enterprise,Core Banking,99.0,73.8,894.81,99.8
+LOG-50612,2026-08-22,SRV-101,Production,Azure-UAE,Linux Ubuntu,Internal Apps,46.9,67.5,537.01,99.98
+LOG-50613,2026-02-14,SRV-119,Production,Riyadh-DC,Windows Server,Data Engineering,75.6,67.7,493.59,99.83
+LOG-50614,2026-10-22,SRV-109,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,45.0,53.8,266.04,99.63
+LOG-50615,2026-10-16,SRV-116,Development,Azure-UAE,Linux Ubuntu,Data Engineering,2.7,31.3,709.19,98.72
+LOG-50616,2026-05-14,SRV-102,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,22.0,68.0,585.91,99.03
+LOG-50617,2026-10-03,SRV-102,Production,Azure-UAE,Linux Ubuntu,Data Engineering,54.1,88.2,788.46,99.82
+LOG-50618,2026-09-08,SRV-111,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,2.0,30.3,403.65,98.23
+LOG-50619,2026-11-29,SRV-109,Development,Jeddah-DC,Linux Ubuntu,Core Banking,13.5,21.7,333.78,99.83
+LOG-50620,2026-01-22,SRV-104,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,11.1,31.5,842.09,99.09
+LOG-50621,2026-05-29,SRV-115,Production,Riyadh-DC,Windows Server,Cybersecurity,64.6,98.0,1064.77,99.71
+LOG-50622,2026-11-07,SRV-101,Staging,Jeddah-DC,Linux Ubuntu,E-Commerce,45.8,30.3,507.19,98.79
+LOG-50623,2026-08-16,SRV-117,Production,Riyadh-DC,Windows Server,Cybersecurity,79.0,65.5,970.08,99.96
+LOG-50624,2026-05-07,SRV-112,Development,Jeddah-DC,Linux Ubuntu,Cybersecurity,17.3,24.3,741.02,97.63
+LOG-50625,2026-03-25,SRV-106,Production,AWS-Me-South,Windows Server,Data Engineering,99.0,79.9,579.48,99.82
+LOG-50626,2026-07-03,SRV-101,Staging,AWS-Me-South,Windows Server,E-Commerce,28.9,41.9,522.98,99.34
+LOG-50627,2026-09-08,SRV-103,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,24.6,32.5,415.04,98.62
+LOG-50628,2026-04-16,SRV-103,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,34.3,30.0,402.37,99.4
+LOG-50629,2026-04-14,SRV-110,Production,Riyadh-DC,Linux Ubuntu,Core Banking,65.5,97.6,639.22,99.85
+LOG-50630,2026-01-12,SRV-103,Testing,Azure-UAE,Windows Server,Cybersecurity,10.8,42.5,651.14,99.69
+LOG-50631,2026-10-30,SRV-101,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,62.6,58.4,614.6,98.69
+LOG-50632,2026-06-17,SRV-107,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,16.0,7.6,778.57,97.31
+LOG-50633,2026-10-18,SRV-112,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,13.3,26.7,608.24,97.01
+LOG-50634,2026-02-24,SRV-107,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,43.9,53.9,649.24,98.8
+LOG-50635,2026-04-12,SRV-115,Staging,Azure-UAE,Linux Ubuntu,E-Commerce,53.5,32.4,274.96,99.52
+LOG-50636,2026-01-12,SRV-110,Testing,AWS-Me-South,Windows Server,Cybersecurity,21.9,22.4,736.55,97.17
+LOG-50637,2026-07-10,SRV-108,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,23.1,5.0,636.32,98.61
+LOG-50638,2026-01-12,SRV-103,Testing,AWS-Me-South,RedHat Enterprise,Cybersecurity,12.0,33.0,656.62,99.43
+LOG-50639,2026-06-10,SRV-108,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,19.9,33.2,448.01,99.91
+LOG-50640,2026-02-10,SRV-105,Production,AWS-Me-South,Windows Server,E-Commerce,54.6,66.4,687.15,99.55
+LOG-50641,2026-01-28,SRV-107,Development,Jeddah-DC,RedHat Enterprise,Data Engineering,25.5,30.6,421.33,97.79
+LOG-50642,2026-10-14,SRV-118,Development,AWS-Me-South,Windows Server,Data Engineering,14.4,28.0,598.37,97.07
+LOG-50643,2026-08-09,SRV-102,Production,AWS-Me-South,Windows Server,Cybersecurity,91.0,87.9,802.28,99.62
+LOG-50644,2026-04-24,SRV-106,Development,Azure-UAE,RedHat Enterprise,Cybersecurity,6.4,30.1,358.47,98.05
+LOG-50645,2026-03-28,SRV-108,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,84.0,84.0,946.55,99.76
+LOG-50646,2026-07-22,SRV-114,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,56.2,51.8,330.79,99.33
+LOG-50647,2026-01-18,SRV-119,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,3.2,27.7,797.12,98.13
+LOG-50648,2026-03-11,SRV-110,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,2.0,22.0,513.96,99.79
+LOG-50649,2026-08-02,SRV-106,Staging,Riyadh-DC,RedHat Enterprise,Core Banking,67.2,35.1,548.8,99.8
+LOG-50650,2026-09-18,SRV-105,Development,AWS-Me-South,RedHat Enterprise,Core Banking,4.8,21.7,560.79,97.51
+LOG-50651,2026-05-14,SRV-118,Production,Riyadh-DC,RedHat Enterprise,Core Banking,39.9,91.6,604.42,99.76
+LOG-50652,2026-06-27,SRV-118,Development,Riyadh-DC,Windows Server,Core Banking,12.0,15.8,357.81,98.38
+LOG-50653,2026-01-30,SRV-111,Testing,AWS-Me-South,Windows Server,Internal Apps,18.4,29.0,820.85,98.41
+LOG-50654,2026-06-19,SRV-115,Production,Riyadh-DC,Windows Server,Core Banking,66.6,62.2,957.66,99.51
+LOG-50655,2026-02-08,SRV-116,Development,AWS-Me-South,Windows Server,Core Banking,17.3,30.3,619.03,99.34
+LOG-50656,2026-06-23,SRV-102,Staging,Riyadh-DC,Linux Ubuntu,Internal Apps,44.4,42.8,300.0,99.11
+LOG-50657,2026-01-11,SRV-116,Staging,Azure-UAE,Windows Server,Cybersecurity,38.1,71.4,604.47,99.91
+LOG-50658,2026-11-25,SRV-110,Production,Riyadh-DC,RedHat Enterprise,E-Commerce,45.0,64.4,1080.71,99.96
+LOG-50659,2026-07-28,SRV-111,Production,Azure-UAE,Windows Server,Data Engineering,84.4,79.2,791.68,99.51
+LOG-50660,2026-03-23,SRV-101,Production,AWS-Me-South,Windows Server,Data Engineering,83.9,76.0,931.39,99.81
+LOG-50661,2026-09-03,SRV-115,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,22.2,17.4,586.64,98.94
+LOG-50662,2026-05-29,SRV-110,Development,Azure-UAE,Windows Server,Core Banking,22.7,35.1,842.32,98.96
+LOG-50663,2026-10-22,SRV-103,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,75.6,69.2,1089.64,99.7
+LOG-50664,2026-04-05,SRV-106,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,73.0,96.8,973.24,99.72
+LOG-50665,2026-09-13,SRV-108,Production,AWS-Me-South,RedHat Enterprise,Cybersecurity,55.2,94.7,1171.19,99.96
+LOG-50666,2026-11-02,SRV-117,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,22.4,9.9,501.25,98.48
+LOG-50667,2026-06-04,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,29.5,59.6,415.18,99.76
+LOG-50668,2026-10-05,SRV-118,Production,Azure-UAE,Linux Ubuntu,Internal Apps,48.7,80.5,774.27,99.79
+LOG-50669,2026-10-22,SRV-109,Production,Jeddah-DC,Windows Server,Cybersecurity,81.3,88.1,1077.79,99.97
+LOG-50670,2026-11-05,SRV-109,Production,Azure-UAE,RedHat Enterprise,Internal Apps,63.8,84.3,1187.73,99.91
+LOG-50671,2026-10-03,SRV-108,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,47.0,78.8,760.51,99.61
+LOG-50672,2026-03-19,SRV-101,Testing,AWS-Me-South,Windows Server,Core Banking,7.5,21.5,737.89,99.16
+LOG-50673,2026-05-05,SRV-119,Development,Azure-UAE,Windows Server,Data Engineering,10.3,15.5,826.84,99.03
+LOG-50674,2026-01-06,SRV-120,Production,Jeddah-DC,RedHat Enterprise,E-Commerce,61.3,77.2,905.38,99.77
+LOG-50675,2026-03-12,SRV-104,Production,AWS-Me-South,Windows Server,Data Engineering,55.4,83.6,924.71,99.72
+LOG-50676,2026-06-05,SRV-108,Production,Riyadh-DC,Linux Ubuntu,Core Banking,72.6,72.2,485.77,99.96
+LOG-50677,2026-08-09,SRV-118,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,70.7,45.1,1033.18,99.73
+LOG-50678,2026-05-15,SRV-111,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,10.2,36.4,667.32,99.21
+LOG-50679,2026-10-07,SRV-109,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,78.6,59.1,693.17,99.88
+LOG-50680,2026-12-01,SRV-117,Development,Riyadh-DC,Windows Server,Core Banking,26.0,27.7,431.24,99.64
+LOG-50681,2026-11-14,SRV-115,Development,Riyadh-DC,Windows Server,Internal Apps,2.0,22.8,649.19,98.93
+LOG-50682,2026-03-21,SRV-105,Staging,AWS-Me-South,Windows Server,E-Commerce,48.7,84.0,527.93,99.5
+LOG-50683,2026-11-07,SRV-111,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,65.6,83.5,806.87,99.91
+LOG-50684,2026-04-29,SRV-107,Testing,Riyadh-DC,Windows Server,Core Banking,6.0,18.1,540.99,97.34
+LOG-50685,2026-11-09,SRV-120,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,45.3,67.3,805.63,99.61
+LOG-50686,2026-03-06,SRV-115,Testing,Jeddah-DC,Linux Ubuntu,E-Commerce,17.2,5.0,445.1,99.51
+LOG-50687,2026-07-04,SRV-102,Staging,Riyadh-DC,Linux Ubuntu,Internal Apps,35.0,24.3,488.47,99.82
+LOG-50688,2026-09-13,SRV-115,Production,Jeddah-DC,Windows Server,E-Commerce,51.3,90.2,834.49,99.74
+LOG-50689,2026-09-01,SRV-108,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,16.8,5.0,780.56,98.76
+LOG-50690,2026-05-11,SRV-120,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,92.1,67.8,855.99,99.8
+LOG-50691,2026-03-28,SRV-105,Staging,AWS-Me-South,Windows Server,E-Commerce,52.3,41.4,448.9,98.7
+LOG-50692,2026-07-25,SRV-117,Production,Azure-UAE,Windows Server,Internal Apps,63.1,66.2,658.45,99.78
+LOG-50693,2026-09-06,SRV-102,Production,Azure-UAE,RedHat Enterprise,Core Banking,79.0,71.8,974.01,99.81
+LOG-50694,2026-05-14,SRV-115,Production,Riyadh-DC,Windows Server,Core Banking,50.5,60.6,570.48,99.81
+LOG-50695,2026-01-16,SRV-103,Development,AWS-Me-South,Windows Server,Internal Apps,9.7,25.8,562.92,98.95
+LOG-50696,2026-05-05,SRV-118,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,44.1,53.4,613.33,98.74
+LOG-50697,2026-07-23,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,74.3,53.7,1141.32,99.66
+LOG-50698,2026-11-23,SRV-118,Development,Jeddah-DC,RedHat Enterprise,E-Commerce,7.5,9.2,786.05,97.07
+LOG-50699,2026-08-17,SRV-119,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,17.9,11.1,689.97,98.03
+LOG-50700,2026-09-26,SRV-106,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,48.9,65.6,1087.46,99.95
+LOG-50701,2026-10-05,SRV-115,Development,Jeddah-DC,Windows Server,Core Banking,8.6,5.0,706.17,97.24
+LOG-50702,2026-06-24,SRV-104,Testing,Riyadh-DC,RedHat Enterprise,E-Commerce,19.6,17.2,560.09,99.87
+LOG-50703,2026-07-18,SRV-110,Staging,Jeddah-DC,Windows Server,Data Engineering,14.5,44.2,498.52,99.36
+LOG-50704,2026-09-11,SRV-102,Production,Azure-UAE,Windows Server,Data Engineering,67.6,69.3,1158.37,99.78
+LOG-50705,2026-01-15,SRV-111,Development,Azure-UAE,Linux Ubuntu,Data Engineering,11.9,23.6,392.26,97.3
+LOG-50706,2026-10-03,SRV-108,Production,AWS-Me-South,Linux Ubuntu,Core Banking,81.2,98.0,778.27,99.63
+LOG-50707,2026-07-27,SRV-116,Staging,AWS-Me-South,Windows Server,Data Engineering,6.7,63.4,330.73,99.99
+LOG-50708,2026-08-24,SRV-102,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,49.6,56.5,399.51,98.85
+LOG-50709,2026-11-12,SRV-107,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,60.1,61.9,897.8,99.96
+LOG-50710,2026-06-11,SRV-105,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,64.8,75.4,590.16,99.85
+LOG-50711,2026-10-17,SRV-111,Staging,Jeddah-DC,Linux Ubuntu,Cybersecurity,19.8,75.6,377.25,99.45
+LOG-50712,2026-01-12,SRV-108,Production,Riyadh-DC,Linux Ubuntu,Core Banking,58.3,68.6,711.15,99.6
+LOG-50713,2026-04-15,SRV-109,Staging,Azure-UAE,Windows Server,Cybersecurity,77.7,61.0,438.31,99.89
+LOG-50714,2026-10-27,SRV-107,Production,Azure-UAE,RedHat Enterprise,Core Banking,73.8,51.7,690.03,99.85
+LOG-50715,2026-08-28,SRV-115,Development,Jeddah-DC,Windows Server,Data Engineering,11.1,18.2,410.82,98.94
+LOG-50716,2026-08-10,SRV-114,Production,Azure-UAE,Linux Ubuntu,Internal Apps,56.1,61.3,827.69,99.58
+LOG-50717,2026-04-21,SRV-114,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,24.0,39.1,316.66,99.1
+LOG-50718,2026-07-25,SRV-116,Staging,Riyadh-DC,Windows Server,Cybersecurity,51.6,60.2,522.41,98.83
+LOG-50719,2026-05-12,SRV-103,Development,AWS-Me-South,Windows Server,Internal Apps,5.7,18.9,484.88,98.66
+LOG-50720,2026-07-06,SRV-116,Production,Jeddah-DC,RedHat Enterprise,Cybersecurity,71.4,76.3,848.02,99.61
+LOG-50721,2026-10-30,SRV-104,Development,Azure-UAE,Windows Server,Internal Apps,18.6,12.1,584.37,98.57
+LOG-50722,2026-05-17,SRV-119,Testing,Riyadh-DC,Linux Ubuntu,Cybersecurity,12.6,15.7,636.25,99.23
+LOG-50723,2026-09-23,SRV-103,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,77.2,72.3,1004.5,99.55
+LOG-50724,2026-07-11,SRV-101,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,12.7,22.0,752.6,97.24
+LOG-50725,2026-07-07,SRV-118,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,54.1,80.6,737.49,99.82
+LOG-50726,2026-12-02,SRV-112,Production,AWS-Me-South,RedHat Enterprise,Data Engineering,72.1,71.7,843.63,99.89
+LOG-50727,2026-06-11,SRV-116,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,8.4,28.0,337.11,97.1
+LOG-50728,2026-11-15,SRV-115,Production,Riyadh-DC,Windows Server,Cybersecurity,44.4,86.2,462.52,99.58
+LOG-50729,2026-10-09,SRV-111,Development,AWS-Me-South,RedHat Enterprise,E-Commerce,13.3,36.0,411.63,99.75
+LOG-50730,2026-08-17,SRV-111,Production,AWS-Me-South,Windows Server,Internal Apps,39.0,75.6,989.48,99.69
+LOG-50731,2026-02-13,SRV-112,Production,Azure-UAE,Windows Server,E-Commerce,99.0,69.9,1197.45,99.55
+LOG-50732,2026-10-30,SRV-108,Testing,Azure-UAE,Windows Server,Data Engineering,6.4,36.6,654.61,99.43
+LOG-50733,2026-08-11,SRV-120,Testing,Azure-UAE,Windows Server,E-Commerce,10.7,16.0,573.39,97.85
+LOG-50734,2026-11-21,SRV-110,Staging,Azure-UAE,Linux Ubuntu,Internal Apps,69.6,35.7,321.87,99.93
+LOG-50735,2026-04-19,SRV-103,Production,Azure-UAE,Windows Server,Internal Apps,71.3,83.4,644.45,99.86
+LOG-50736,2026-03-11,SRV-115,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,48.9,63.1,983.18,99.94
+LOG-50737,2026-02-11,SRV-113,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,2.0,25.7,698.09,99.82
+LOG-50738,2026-05-23,SRV-117,Production,AWS-Me-South,RedHat Enterprise,Cybersecurity,75.1,75.4,941.46,100.0
+LOG-50739,2026-05-04,SRV-114,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,10.5,17.0,740.93,97.54
+LOG-50740,2026-01-24,SRV-102,Staging,Jeddah-DC,Windows Server,Internal Apps,16.0,66.6,446.86,99.17
+LOG-50741,2026-03-22,SRV-101,Testing,Riyadh-DC,Windows Server,Internal Apps,8.8,13.9,361.66,98.91
+LOG-50742,2026-06-20,SRV-101,Production,Jeddah-DC,Windows Server,E-Commerce,98.1,76.2,611.42,99.61
+LOG-50743,2026-08-05,SRV-110,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,11.4,18.1,412.25,98.05
+LOG-50744,2026-08-21,SRV-103,Testing,AWS-Me-South,Linux Ubuntu,Data Engineering,18.5,24.9,409.35,97.23
+LOG-50745,2026-08-06,SRV-116,Development,AWS-Me-South,RedHat Enterprise,Core Banking,16.4,13.0,513.49,98.43
+LOG-50746,2026-08-29,SRV-119,Staging,Azure-UAE,Linux Ubuntu,Core Banking,42.8,26.8,590.04,99.5
+LOG-50747,2026-01-11,SRV-114,Testing,AWS-Me-South,Windows Server,Core Banking,18.0,22.1,730.48,98.1
+LOG-50748,2026-12-01,SRV-116,Development,Riyadh-DC,Linux Ubuntu,Core Banking,20.6,30.7,585.3,99.27
+LOG-50749,2026-04-08,SRV-101,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,47.4,81.2,479.81,99.96
+LOG-50750,2026-09-08,SRV-120,Production,Azure-UAE,RedHat Enterprise,Internal Apps,86.6,80.8,836.0,99.5
+LOG-50751,2026-11-18,SRV-109,Testing,Azure-UAE,Linux Ubuntu,Data Engineering,15.2,21.8,618.5,99.77
+LOG-50752,2026-01-09,SRV-119,Testing,Riyadh-DC,Linux Ubuntu,Core Banking,19.5,30.1,745.1,98.86
+LOG-50753,2026-01-15,SRV-116,Production,Azure-UAE,RedHat Enterprise,E-Commerce,83.6,68.4,479.3,99.92
+LOG-50754,2026-07-10,SRV-117,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,7.9,16.8,439.27,98.63
+LOG-50755,2026-01-28,SRV-110,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,2.0,18.1,669.39,99.29
+LOG-50756,2026-01-15,SRV-102,Production,Jeddah-DC,Windows Server,Internal Apps,47.6,60.2,559.1,99.7
+LOG-50757,2026-10-05,SRV-103,Testing,AWS-Me-South,Windows Server,Core Banking,5.1,28.1,662.42,98.43
+LOG-50758,2026-07-24,SRV-120,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,10.5,15.0,327.36,97.82
+LOG-50759,2026-04-06,SRV-110,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,9.8,22.7,615.41,99.44
+LOG-50760,2026-06-21,SRV-110,Staging,AWS-Me-South,Linux Ubuntu,Core Banking,31.7,46.6,254.63,98.82
+LOG-50761,2026-10-24,SRV-112,Testing,Riyadh-DC,Windows Server,Cybersecurity,10.4,5.0,790.47,98.75
+LOG-50762,2026-07-16,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,82.7,79.1,896.1,99.96
+LOG-50763,2026-06-23,SRV-110,Development,Azure-UAE,RedHat Enterprise,Cybersecurity,2.0,28.6,331.11,98.26
+LOG-50764,2026-11-03,SRV-119,Staging,AWS-Me-South,Windows Server,E-Commerce,43.6,61.6,571.93,99.72
+LOG-50765,2026-06-30,SRV-105,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,45.5,79.7,611.61,99.79
+LOG-50766,2026-01-10,SRV-102,Production,Azure-UAE,Linux Ubuntu,Core Banking,64.8,87.0,957.73,99.81
+LOG-50767,2026-03-12,SRV-109,Production,Jeddah-DC,Linux Ubuntu,Core Banking,44.0,60.4,947.71,99.82
+LOG-50768,2026-04-17,SRV-110,Testing,Jeddah-DC,Windows Server,E-Commerce,12.0,28.0,661.56,97.19
+LOG-50769,2026-08-14,SRV-116,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,9.6,9.4,617.77,97.58
+LOG-50770,2026-02-27,SRV-118,Production,Azure-UAE,Linux Ubuntu,Core Banking,47.7,93.1,711.36,99.67
+LOG-50771,2026-11-13,SRV-120,Production,AWS-Me-South,Windows Server,Internal Apps,87.0,64.0,664.21,99.84
+LOG-50772,2026-03-06,SRV-117,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,12.9,26.4,452.3,98.14
+LOG-50773,2026-04-04,SRV-104,Staging,Azure-UAE,RedHat Enterprise,E-Commerce,53.8,49.2,528.65,99.54
+LOG-50774,2026-05-12,SRV-113,Production,Riyadh-DC,Windows Server,E-Commerce,58.6,61.3,849.71,99.75
+LOG-50775,2026-11-05,SRV-113,Staging,AWS-Me-South,Windows Server,Cybersecurity,20.7,44.2,347.58,99.41
+LOG-50776,2026-01-10,SRV-115,Production,Riyadh-DC,Windows Server,E-Commerce,76.2,63.8,1011.86,99.54
+LOG-50777,2026-11-13,SRV-102,Staging,Riyadh-DC,Linux Ubuntu,Internal Apps,25.9,44.5,523.64,99.03
+LOG-50778,2026-06-20,SRV-115,Production,Riyadh-DC,Linux Ubuntu,Core Banking,86.5,78.6,740.44,99.84
+LOG-50779,2026-01-02,SRV-107,Production,Azure-UAE,Windows Server,Internal Apps,49.1,67.4,1146.16,99.54
+LOG-50780,2026-06-16,SRV-115,Development,AWS-Me-South,Windows Server,Core Banking,3.4,9.6,341.18,99.45
+LOG-50781,2026-07-13,SRV-114,Staging,Riyadh-DC,Windows Server,Internal Apps,23.8,68.8,310.61,99.76
+LOG-50782,2026-01-11,SRV-107,Production,Jeddah-DC,Windows Server,Internal Apps,63.1,61.3,773.66,99.55
+LOG-50783,2026-08-03,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,76.9,85.6,782.2,99.92
+LOG-50784,2026-03-05,SRV-120,Production,Azure-UAE,Linux Ubuntu,Internal Apps,85.3,64.8,1094.61,99.58
+LOG-50785,2026-04-09,SRV-111,Development,Jeddah-DC,Windows Server,Cybersecurity,14.3,14.7,425.87,98.05
+LOG-50786,2026-01-12,SRV-115,Testing,AWS-Me-South,Windows Server,Cybersecurity,5.7,8.1,764.55,97.61
+LOG-50787,2026-04-07,SRV-119,Production,Riyadh-DC,Windows Server,E-Commerce,76.5,91.4,1130.35,99.95
+LOG-50788,2026-04-24,SRV-114,Testing,Riyadh-DC,Linux Ubuntu,Cybersecurity,10.8,34.6,597.38,98.48
+LOG-50789,2026-08-20,SRV-116,Testing,Riyadh-DC,Windows Server,E-Commerce,14.2,18.1,704.22,97.51
+LOG-50790,2026-10-14,SRV-110,Staging,AWS-Me-South,Windows Server,Core Banking,52.4,59.6,302.18,99.14
+LOG-50791,2026-07-10,SRV-117,Development,Azure-UAE,Windows Server,Data Engineering,17.5,10.5,758.2,97.03
+LOG-50792,2026-03-04,SRV-111,Production,Riyadh-DC,RedHat Enterprise,Cybersecurity,67.1,77.1,776.09,99.76
+LOG-50793,2026-10-26,SRV-103,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,84.4,75.2,982.44,99.62
+LOG-50794,2026-05-19,SRV-101,Testing,Azure-UAE,Linux Ubuntu,Core Banking,7.6,13.2,435.5,97.35
+LOG-50795,2026-03-28,SRV-106,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,68.1,81.8,789.58,99.63
+LOG-50796,2026-08-11,SRV-118,Development,Azure-UAE,RedHat Enterprise,Cybersecurity,10.5,19.8,714.8,99.13
+LOG-50797,2026-04-18,SRV-102,Production,Jeddah-DC,Windows Server,Data Engineering,81.5,72.4,474.3,99.7
+LOG-50798,2026-03-20,SRV-118,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,13.3,17.9,493.01,97.97
+LOG-50799,2026-07-19,SRV-113,Production,Jeddah-DC,Windows Server,Data Engineering,69.4,62.4,529.63,99.53
+LOG-50800,2026-11-28,SRV-118,Production,AWS-Me-South,Windows Server,Internal Apps,65.8,75.0,1112.16,99.7
+LOG-50801,2026-08-30,SRV-106,Development,Azure-UAE,Linux Ubuntu,Data Engineering,28.9,26.7,690.11,97.12
+LOG-50802,2026-11-24,SRV-112,Production,AWS-Me-South,Linux Ubuntu,Core Banking,99.0,60.6,570.23,99.78
+LOG-50803,2026-08-28,SRV-108,Development,Azure-UAE,Linux Ubuntu,Cybersecurity,9.6,20.5,359.5,97.91
+LOG-50804,2026-06-01,SRV-109,Production,AWS-Me-South,RedHat Enterprise,Cybersecurity,88.7,68.7,903.27,99.64
+LOG-50805,2026-08-20,SRV-113,Production,Azure-UAE,Windows Server,Cybersecurity,86.6,85.5,753.9,99.76
+LOG-50806,2026-04-04,SRV-118,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,58.5,71.9,996.94,99.67
+LOG-50807,2026-07-06,SRV-118,Development,Jeddah-DC,Windows Server,Cybersecurity,15.0,16.8,766.44,99.88
+LOG-50808,2026-02-18,SRV-114,Development,Azure-UAE,Linux Ubuntu,Internal Apps,9.4,17.8,408.55,99.35
+LOG-50809,2026-03-18,SRV-118,Testing,AWS-Me-South,Windows Server,Data Engineering,10.9,5.0,429.1,98.6
+LOG-50810,2026-02-28,SRV-108,Staging,Jeddah-DC,Linux Ubuntu,Cybersecurity,46.8,67.8,406.2,99.28
+LOG-50811,2026-08-01,SRV-113,Production,Azure-UAE,Windows Server,Internal Apps,77.5,55.0,966.71,99.62
+LOG-50812,2026-10-24,SRV-110,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,46.0,62.3,266.33,99.03
+LOG-50813,2026-03-05,SRV-101,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,3.7,13.8,520.96,98.51
+LOG-50814,2026-04-28,SRV-113,Staging,Jeddah-DC,RedHat Enterprise,Data Engineering,31.5,48.8,447.7,99.38
+LOG-50815,2026-06-24,SRV-102,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,99.0,94.9,837.21,99.86
+LOG-50816,2026-05-07,SRV-113,Development,Riyadh-DC,Linux Ubuntu,Internal Apps,10.5,35.8,717.19,98.46
+LOG-50817,2026-05-31,SRV-112,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,52.2,31.2,282.33,99.9
+LOG-50818,2026-09-20,SRV-110,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,49.5,77.9,1012.55,99.74
+LOG-50819,2026-09-24,SRV-118,Production,Jeddah-DC,Windows Server,Core Banking,74.6,58.6,772.57,99.66
+LOG-50820,2026-04-19,SRV-109,Production,Azure-UAE,Linux Ubuntu,E-Commerce,56.8,82.2,491.85,99.81
+LOG-50821,2026-09-08,SRV-104,Development,Jeddah-DC,Windows Server,Internal Apps,16.4,12.7,654.62,98.77
+LOG-50822,2026-06-01,SRV-102,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,2.0,26.8,606.02,97.32
+LOG-50823,2026-01-17,SRV-108,Production,AWS-Me-South,Windows Server,Data Engineering,48.0,98.0,726.01,99.89
+LOG-50824,2026-01-16,SRV-110,Development,Jeddah-DC,Linux Ubuntu,Cybersecurity,13.6,14.4,389.99,97.2
+LOG-50825,2026-02-12,SRV-117,Production,Azure-UAE,Windows Server,Data Engineering,41.6,61.5,489.89,99.88
+LOG-50826,2026-03-07,SRV-119,Production,AWS-Me-South,Windows Server,Core Banking,66.3,86.4,692.45,99.88
+LOG-50827,2026-01-22,SRV-115,Production,Azure-UAE,Windows Server,Internal Apps,51.0,57.9,679.07,99.82
+LOG-50828,2026-06-04,SRV-107,Staging,AWS-Me-South,Windows Server,Internal Apps,45.2,75.5,425.41,99.76
+LOG-50829,2026-07-27,SRV-108,Testing,AWS-Me-South,Linux Ubuntu,Cybersecurity,13.7,5.0,815.39,98.1
+LOG-50830,2026-01-30,SRV-119,Staging,Riyadh-DC,Linux Ubuntu,Core Banking,37.1,45.0,566.71,99.95
+LOG-50831,2026-08-09,SRV-113,Testing,Azure-UAE,Windows Server,Cybersecurity,14.1,21.1,374.64,98.93
+LOG-50832,2026-04-21,SRV-117,Testing,Jeddah-DC,Windows Server,Cybersecurity,21.5,16.6,790.77,99.26
+LOG-50833,2026-04-09,SRV-111,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,28.1,56.6,429.62,98.9
+LOG-50834,2026-07-21,SRV-102,Production,Azure-UAE,Linux Ubuntu,Core Banking,56.6,62.6,458.0,99.96
+LOG-50835,2026-06-20,SRV-114,Staging,Azure-UAE,RedHat Enterprise,Cybersecurity,59.7,11.0,610.31,99.58
+LOG-50836,2026-09-04,SRV-118,Staging,Riyadh-DC,Linux Ubuntu,E-Commerce,55.2,52.5,441.58,99.93
+LOG-50837,2026-04-22,SRV-109,Production,Jeddah-DC,Linux Ubuntu,Core Banking,44.9,85.8,868.65,99.87
+LOG-50838,2026-10-11,SRV-104,Production,Riyadh-DC,Windows Server,Core Banking,62.9,88.0,1097.5,99.73
+LOG-50839,2026-09-06,SRV-118,Testing,Riyadh-DC,Linux Ubuntu,Data Engineering,23.6,28.9,618.48,97.16
+LOG-50840,2026-03-18,SRV-109,Testing,AWS-Me-South,Windows Server,E-Commerce,16.5,31.6,708.7,98.38
+LOG-50841,2026-03-10,SRV-113,Production,Riyadh-DC,Linux Ubuntu,Core Banking,73.5,71.1,1010.2,99.67
+LOG-50842,2026-11-05,SRV-104,Production,Azure-UAE,Windows Server,E-Commerce,54.2,58.0,1188.95,99.91
+LOG-50843,2026-06-01,SRV-109,Production,AWS-Me-South,Windows Server,Core Banking,99.0,95.1,1160.04,99.95
+LOG-50844,2026-10-09,SRV-118,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,51.0,49.1,261.6,99.89
+LOG-50845,2026-10-02,SRV-101,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,4.1,31.5,742.46,99.62
+LOG-50846,2026-09-30,SRV-116,Development,Jeddah-DC,Windows Server,Data Engineering,21.8,27.3,628.79,97.82
+LOG-50847,2026-11-15,SRV-119,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,71.7,78.6,639.12,99.62
+LOG-50848,2026-03-21,SRV-101,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,27.6,20.7,800.98,97.3
+LOG-50849,2026-03-07,SRV-105,Production,Azure-UAE,Windows Server,Data Engineering,43.7,80.0,774.42,99.6
+LOG-50850,2026-06-25,SRV-120,Testing,Jeddah-DC,Linux Ubuntu,Data Engineering,2.0,16.8,352.09,97.79
+LOG-50851,2026-03-30,SRV-111,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,66.9,80.3,1188.17,99.56
+LOG-50852,2026-11-16,SRV-116,Production,Azure-UAE,Linux Ubuntu,Core Banking,99.0,93.1,979.8,99.87
+LOG-50853,2026-09-28,SRV-103,Development,AWS-Me-South,Linux Ubuntu,Data Engineering,15.2,21.1,589.19,98.97
+LOG-50854,2026-11-16,SRV-103,Development,Azure-UAE,Linux Ubuntu,Core Banking,6.2,19.9,432.29,99.85
+LOG-50855,2026-09-28,SRV-117,Testing,Riyadh-DC,Windows Server,Internal Apps,18.7,20.1,550.92,98.42
+LOG-50856,2026-07-01,SRV-112,Staging,AWS-Me-South,Windows Server,E-Commerce,23.2,53.0,602.95,99.89
+LOG-50857,2026-04-14,SRV-104,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,68.5,58.7,515.13,99.58
+LOG-50858,2026-07-16,SRV-111,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,52.5,36.4,425.03,99.61
+LOG-50859,2026-05-16,SRV-116,Testing,AWS-Me-South,RedHat Enterprise,Data Engineering,5.0,26.0,386.47,99.58
+LOG-50860,2026-08-29,SRV-105,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,59.8,90.0,806.4,99.88
+LOG-50861,2026-03-03,SRV-113,Development,Jeddah-DC,Windows Server,Cybersecurity,13.8,16.9,316.34,99.31
+LOG-50862,2026-08-27,SRV-102,Production,Jeddah-DC,Linux Ubuntu,Core Banking,61.0,74.6,1175.12,99.55
+LOG-50863,2026-09-16,SRV-101,Development,Jeddah-DC,Windows Server,Data Engineering,11.8,35.8,415.36,98.78
+LOG-50864,2026-05-24,SRV-116,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,26.9,55.9,499.57,99.43
+LOG-50865,2026-12-03,SRV-104,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,12.3,51.4,485.77,99.6
+LOG-50866,2026-02-17,SRV-102,Production,AWS-Me-South,RedHat Enterprise,E-Commerce,66.7,94.0,893.75,99.78
+LOG-50867,2026-03-17,SRV-117,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,46.9,38.3,616.61,98.53
+LOG-50868,2026-09-22,SRV-117,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,40.3,40.1,261.99,99.18
+LOG-50869,2026-09-29,SRV-115,Development,Riyadh-DC,Linux Ubuntu,Data Engineering,2.0,34.7,546.7,98.65
+LOG-50870,2026-04-04,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,34.8,77.3,659.5,99.65
+LOG-50871,2026-01-18,SRV-103,Production,Azure-UAE,RedHat Enterprise,Core Banking,48.4,68.9,562.25,99.78
+LOG-50872,2026-10-07,SRV-116,Development,Riyadh-DC,RedHat Enterprise,E-Commerce,19.7,15.2,397.29,99.5
+LOG-50873,2026-06-24,SRV-114,Development,Jeddah-DC,Windows Server,E-Commerce,2.0,31.9,722.03,98.24
+LOG-50874,2026-02-25,SRV-114,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,64.4,63.5,846.24,99.68
+LOG-50875,2026-06-03,SRV-120,Development,Riyadh-DC,Windows Server,Core Banking,9.5,18.8,302.16,99.04
+LOG-50876,2026-07-12,SRV-101,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,4.0,17.6,665.63,98.69
+LOG-50877,2026-06-10,SRV-108,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,70.5,74.0,863.15,99.8
+LOG-50878,2026-08-26,SRV-105,Testing,AWS-Me-South,RedHat Enterprise,Data Engineering,7.7,12.9,786.54,97.13
+LOG-50879,2026-10-15,SRV-101,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,59.9,93.8,597.25,99.87
+LOG-50880,2026-03-16,SRV-120,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,45.7,67.5,864.75,99.78
+LOG-50881,2026-05-21,SRV-105,Production,Jeddah-DC,RedHat Enterprise,Core Banking,69.5,78.0,647.17,99.63
+LOG-50882,2026-01-17,SRV-119,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,77.5,57.6,1053.95,99.64
+LOG-50883,2026-05-03,SRV-116,Production,Azure-UAE,Linux Ubuntu,Data Engineering,37.1,75.1,1004.08,99.52
+LOG-50884,2026-02-20,SRV-110,Production,Riyadh-DC,Windows Server,Cybersecurity,62.8,96.1,992.16,99.99
+LOG-50885,2026-06-14,SRV-116,Production,Riyadh-DC,Linux Ubuntu,Core Banking,81.3,90.8,564.35,99.94
+LOG-50886,2026-03-19,SRV-109,Development,AWS-Me-South,Windows Server,Data Engineering,8.8,17.6,612.6,97.15
+LOG-50887,2026-01-08,SRV-112,Production,Jeddah-DC,Linux Ubuntu,Core Banking,99.0,64.8,691.56,99.61
+LOG-50888,2026-03-26,SRV-116,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,56.8,63.5,1059.38,99.68
+LOG-50889,2026-08-02,SRV-103,Production,AWS-Me-South,Windows Server,Cybersecurity,67.1,60.3,791.02,99.67
+LOG-50890,2026-04-19,SRV-111,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,13.3,20.1,332.68,99.39
+LOG-50891,2026-11-30,SRV-101,Production,Jeddah-DC,Windows Server,Data Engineering,36.8,23.2,1004.4,99.59
+LOG-50892,2026-05-02,SRV-115,Production,Riyadh-DC,Windows Server,Core Banking,78.6,98.0,723.81,99.85
+LOG-50893,2026-07-20,SRV-106,Development,Azure-UAE,RedHat Enterprise,Core Banking,22.5,9.8,624.12,99.2
+LOG-50894,2026-08-11,SRV-112,Staging,Riyadh-DC,Windows Server,E-Commerce,55.2,49.0,326.74,99.29
+LOG-50895,2026-10-18,SRV-112,Development,Azure-UAE,Linux Ubuntu,Core Banking,2.2,18.6,680.25,97.18
+LOG-50896,2026-09-18,SRV-104,Production,Azure-UAE,RedHat Enterprise,Data Engineering,54.3,88.5,607.21,99.54
+LOG-50897,2026-02-07,SRV-106,Development,Azure-UAE,Linux Ubuntu,Core Banking,15.8,25.1,460.69,97.53
+LOG-50898,2026-06-20,SRV-117,Development,AWS-Me-South,Windows Server,Data Engineering,10.3,24.4,758.94,98.52
+LOG-50899,2026-10-15,SRV-108,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,83.4,90.8,898.08,99.62
+LOG-50900,2026-11-19,SRV-107,Production,Riyadh-DC,Windows Server,E-Commerce,75.7,92.6,743.29,99.52
+LOG-50901,2026-09-27,SRV-118,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,19.2,28.5,307.6,97.74
+LOG-50902,2026-02-26,SRV-120,Production,Azure-UAE,Windows Server,E-Commerce,41.6,90.5,753.46,99.51
+LOG-50903,2026-03-27,SRV-113,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,73.4,95.6,517.11,99.95
+LOG-50904,2026-11-19,SRV-113,Staging,AWS-Me-South,RedHat Enterprise,Data Engineering,66.4,39.4,318.59,98.67
+LOG-50905,2026-05-25,SRV-107,Development,AWS-Me-South,Windows Server,Internal Apps,2.0,28.9,767.53,97.51
+LOG-50906,2026-11-16,SRV-101,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,93.3,79.7,1036.84,99.76
+LOG-50907,2026-06-21,SRV-103,Staging,AWS-Me-South,Windows Server,Cybersecurity,43.1,25.3,283.54,98.64
+LOG-50908,2026-07-24,SRV-115,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,35.0,57.8,391.06,99.22
+LOG-50909,2026-11-06,SRV-111,Development,Azure-UAE,RedHat Enterprise,E-Commerce,3.0,9.8,608.65,98.89
+LOG-50910,2026-05-10,SRV-117,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,59.6,14.5,540.68,99.05
+LOG-50911,2026-04-12,SRV-118,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,58.8,70.4,639.34,99.88
+LOG-50912,2026-08-23,SRV-108,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,9.5,17.1,633.1,99.1
+LOG-50913,2026-08-15,SRV-101,Production,AWS-Me-South,Windows Server,E-Commerce,89.5,67.5,615.61,99.84
+LOG-50914,2026-01-17,SRV-117,Testing,Riyadh-DC,Windows Server,Internal Apps,7.7,19.4,521.26,99.7
+LOG-50915,2026-10-28,SRV-112,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,68.4,84.0,921.11,99.74
+LOG-50916,2026-06-14,SRV-102,Staging,Azure-UAE,Linux Ubuntu,E-Commerce,38.0,28.5,262.18,99.48
+LOG-50917,2026-04-23,SRV-112,Testing,Azure-UAE,Windows Server,Cybersecurity,29.2,15.9,508.83,98.58
+LOG-50918,2026-08-05,SRV-110,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,79.2,88.5,484.69,99.5
+LOG-50919,2026-04-02,SRV-111,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,33.2,77.9,646.22,99.57
+LOG-50920,2026-03-24,SRV-116,Production,Jeddah-DC,Windows Server,Cybersecurity,65.9,80.1,674.0,99.64
+LOG-50921,2026-09-25,SRV-104,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,15.1,5.0,745.41,99.49
+LOG-50922,2026-04-13,SRV-115,Development,Riyadh-DC,Linux Ubuntu,E-Commerce,20.2,24.2,468.0,98.46
+LOG-50923,2026-01-07,SRV-105,Staging,Jeddah-DC,Windows Server,Internal Apps,31.7,26.7,572.24,98.7
+LOG-50924,2026-09-13,SRV-110,Testing,AWS-Me-South,Linux Ubuntu,E-Commerce,12.9,41.6,617.67,97.31
+LOG-50925,2026-01-30,SRV-110,Staging,Azure-UAE,Windows Server,Internal Apps,30.1,49.6,564.81,99.88
+LOG-50926,2026-09-25,SRV-109,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,8.6,30.0,310.94,97.74
+LOG-50927,2026-02-18,SRV-119,Production,AWS-Me-South,Windows Server,Cybersecurity,96.1,49.7,1148.58,99.69
+LOG-50928,2026-09-07,SRV-108,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,2.0,5.0,356.69,97.09
+LOG-50929,2026-11-06,SRV-108,Staging,Jeddah-DC,RedHat Enterprise,Internal Apps,54.1,57.5,634.05,98.91
+LOG-50930,2026-08-23,SRV-119,Staging,Azure-UAE,Linux Ubuntu,Core Banking,25.2,50.0,463.38,99.05
+LOG-50931,2026-06-15,SRV-114,Development,Jeddah-DC,RedHat Enterprise,Internal Apps,23.9,27.7,662.07,99.83
+LOG-50932,2026-11-30,SRV-118,Production,Jeddah-DC,Windows Server,Internal Apps,78.3,76.7,459.96,99.78
+LOG-50933,2026-04-28,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,84.8,97.3,1183.94,99.59
+LOG-50934,2026-10-31,SRV-108,Testing,Azure-UAE,Windows Server,E-Commerce,13.6,15.3,415.32,98.8
+LOG-50935,2026-07-17,SRV-111,Testing,AWS-Me-South,Windows Server,Core Banking,34.5,28.0,640.23,98.93
+LOG-50936,2026-11-10,SRV-110,Staging,AWS-Me-South,Windows Server,Data Engineering,30.4,64.9,309.16,99.43
+LOG-50937,2026-10-26,SRV-105,Development,Azure-UAE,Linux Ubuntu,Internal Apps,21.9,29.4,602.43,98.84
+LOG-50938,2026-09-07,SRV-113,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,66.6,98.0,662.81,99.89
+LOG-50939,2026-03-26,SRV-103,Staging,Riyadh-DC,RedHat Enterprise,Internal Apps,57.1,48.2,596.29,99.07
+LOG-50940,2026-06-26,SRV-111,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,6.2,25.5,637.07,99.81
+LOG-50941,2026-09-02,SRV-103,Development,AWS-Me-South,RedHat Enterprise,Internal Apps,12.9,24.2,709.09,99.2
+LOG-50942,2026-07-22,SRV-117,Production,Jeddah-DC,Windows Server,Data Engineering,69.1,78.9,940.29,99.71
+LOG-50943,2026-10-02,SRV-102,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,53.0,44.7,250.77,99.21
+LOG-50944,2026-10-26,SRV-101,Production,Azure-UAE,RedHat Enterprise,Core Banking,79.5,65.5,763.53,99.65
+LOG-50945,2026-12-02,SRV-110,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,48.4,66.2,740.4,99.91
+LOG-50946,2026-11-08,SRV-116,Production,Riyadh-DC,Windows Server,Data Engineering,68.3,65.8,937.67,99.85
+LOG-50947,2026-11-18,SRV-113,Staging,Jeddah-DC,Windows Server,Internal Apps,44.2,41.1,308.5,99.25
+LOG-50948,2026-04-17,SRV-115,Testing,Jeddah-DC,RedHat Enterprise,Data Engineering,34.0,23.4,368.91,97.78
+LOG-50949,2026-10-22,SRV-107,Development,AWS-Me-South,RedHat Enterprise,Data Engineering,15.1,28.1,734.73,98.11
+LOG-50950,2026-10-13,SRV-116,Staging,Riyadh-DC,Windows Server,Internal Apps,34.9,27.6,462.08,98.89
+LOG-50951,2026-04-29,SRV-113,Production,Azure-UAE,RedHat Enterprise,Core Banking,68.4,55.1,726.8,99.83
+LOG-50952,2026-10-22,SRV-102,Development,Azure-UAE,RedHat Enterprise,Internal Apps,11.7,12.1,603.19,98.59
+LOG-50953,2026-12-06,SRV-102,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,59.9,30.8,583.65,99.65
+LOG-50954,2026-02-04,SRV-103,Staging,AWS-Me-South,RedHat Enterprise,Data Engineering,46.6,37.2,471.2,99.51
+LOG-50955,2026-11-26,SRV-102,Staging,Azure-UAE,Windows Server,Data Engineering,40.2,29.8,546.2,99.31
+LOG-50956,2026-10-09,SRV-111,Staging,Riyadh-DC,Windows Server,Data Engineering,58.3,26.0,489.37,98.83
+LOG-50957,2026-09-26,SRV-120,Testing,Azure-UAE,Linux Ubuntu,Data Engineering,4.1,14.9,398.57,97.49
+LOG-50958,2026-09-29,SRV-119,Testing,Riyadh-DC,RedHat Enterprise,E-Commerce,3.3,13.0,627.76,97.7
+LOG-50959,2026-04-11,SRV-119,Production,Azure-UAE,Windows Server,E-Commerce,56.4,66.0,1138.34,99.98
+LOG-50960,2026-10-05,SRV-110,Development,Jeddah-DC,RedHat Enterprise,E-Commerce,25.5,43.5,497.16,97.96
+LOG-50961,2026-06-15,SRV-105,Production,Azure-UAE,RedHat Enterprise,Internal Apps,61.7,82.9,1121.88,99.9
+LOG-50962,2026-10-22,SRV-110,Development,Jeddah-DC,Linux Ubuntu,Data Engineering,5.5,26.1,455.21,98.53
+LOG-50963,2026-05-26,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,E-Commerce,38.9,38.6,285.05,99.36
+LOG-50964,2026-04-24,SRV-111,Development,Azure-UAE,RedHat Enterprise,Internal Apps,13.7,11.7,450.08,98.39
+LOG-50965,2026-07-17,SRV-104,Production,AWS-Me-South,RedHat Enterprise,Cybersecurity,99.0,73.5,1105.35,99.7
+LOG-50966,2026-09-26,SRV-102,Development,Jeddah-DC,RedHat Enterprise,Core Banking,7.0,5.0,798.58,97.11
+LOG-50967,2026-07-25,SRV-102,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,17.9,21.3,484.23,98.59
+LOG-50968,2026-11-17,SRV-106,Development,Azure-UAE,Windows Server,Internal Apps,6.5,11.2,548.07,97.94
+LOG-50969,2026-02-07,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,78.8,81.3,676.5,99.57
+LOG-50970,2026-11-18,SRV-119,Development,Azure-UAE,Linux Ubuntu,Cybersecurity,3.0,6.0,641.92,98.84
+LOG-50971,2026-02-13,SRV-111,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,15.5,18.5,579.31,98.34
+LOG-50972,2026-11-25,SRV-117,Testing,AWS-Me-South,Windows Server,Core Banking,18.8,18.5,791.63,97.29
+LOG-50973,2026-08-20,SRV-102,Production,Azure-UAE,RedHat Enterprise,Data Engineering,75.4,79.7,728.28,99.57
+LOG-50974,2026-05-08,SRV-105,Development,Azure-UAE,Linux Ubuntu,Data Engineering,8.5,17.8,539.72,97.48
+LOG-50975,2026-08-28,SRV-108,Testing,Riyadh-DC,RedHat Enterprise,Data Engineering,4.3,10.0,481.98,98.13
+LOG-50976,2026-08-24,SRV-116,Development,AWS-Me-South,RedHat Enterprise,Cybersecurity,8.1,26.6,501.58,97.12
+LOG-50977,2026-11-21,SRV-105,Production,AWS-Me-South,Windows Server,Core Banking,54.5,69.9,466.32,99.79
+LOG-50978,2026-01-06,SRV-110,Development,Riyadh-DC,Windows Server,Core Banking,7.5,13.4,416.0,98.38
+LOG-50979,2026-09-21,SRV-109,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,68.4,98.0,603.8,99.9
+LOG-50980,2026-07-21,SRV-101,Staging,Azure-UAE,Linux Ubuntu,Cybersecurity,47.6,38.8,560.45,99.16
+LOG-50981,2026-01-25,SRV-105,Development,Azure-UAE,Linux Ubuntu,Internal Apps,2.0,25.8,537.97,98.36
+LOG-50982,2026-04-05,SRV-105,Testing,Azure-UAE,Windows Server,Core Banking,7.1,35.1,317.02,97.62
+LOG-50983,2026-06-15,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,66.3,74.0,639.78,99.91
+LOG-50984,2026-08-08,SRV-107,Production,Azure-UAE,Windows Server,Internal Apps,49.8,62.8,802.93,99.68
+LOG-50985,2026-04-29,SRV-106,Production,Riyadh-DC,Windows Server,Internal Apps,64.5,70.9,971.61,99.81
+LOG-50986,2026-07-26,SRV-106,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,36.4,44.0,398.33,98.63
+LOG-50987,2026-02-23,SRV-111,Development,Azure-UAE,RedHat Enterprise,Data Engineering,3.2,28.1,615.05,97.56
+LOG-50988,2026-03-31,SRV-105,Production,Riyadh-DC,Windows Server,Internal Apps,90.1,77.9,617.92,99.98
+LOG-50989,2026-05-03,SRV-118,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,95.2,54.0,706.66,99.58
+LOG-50990,2026-05-24,SRV-106,Production,Riyadh-DC,Windows Server,E-Commerce,59.4,77.7,809.51,99.6
+LOG-50991,2026-08-28,SRV-101,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,86.9,83.2,614.85,99.87
+LOG-50992,2026-05-24,SRV-104,Testing,AWS-Me-South,Windows Server,Core Banking,9.3,24.8,355.89,99.66
+LOG-50993,2026-06-20,SRV-102,Testing,Azure-UAE,Linux Ubuntu,Core Banking,2.0,14.1,824.22,97.62
+LOG-50994,2026-04-23,SRV-116,Testing,Riyadh-DC,RedHat Enterprise,Cybersecurity,9.0,15.7,401.69,98.87
+LOG-50995,2026-09-20,SRV-108,Production,AWS-Me-South,Linux Ubuntu,Core Banking,52.2,98.0,473.08,99.8
+LOG-50996,2026-05-21,SRV-101,Production,Azure-UAE,Windows Server,E-Commerce,63.7,72.4,1118.04,99.72
+LOG-50997,2026-01-29,SRV-106,Production,Azure-UAE,Windows Server,E-Commerce,80.6,85.9,650.37,99.81
+LOG-50998,2026-06-01,SRV-118,Testing,Azure-UAE,Linux Ubuntu,Cybersecurity,20.4,11.2,737.24,99.61
+LOG-50999,2026-07-24,SRV-103,Testing,Riyadh-DC,Windows Server,E-Commerce,25.7,20.0,531.17,97.72
+LOG-51000,2026-09-24,SRV-108,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,99.0,78.8,485.55,99.66
+LOG-51001,2026-04-16,SRV-101,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,51.3,68.1,608.94,99.71
+LOG-51002,2026-11-08,SRV-102,Staging,Riyadh-DC,Linux Ubuntu,Core Banking,17.6,79.2,335.31,99.23
+LOG-51003,2026-09-12,SRV-117,Development,Azure-UAE,Linux Ubuntu,Data Engineering,16.0,24.4,738.68,97.12
+LOG-51004,2026-07-23,SRV-119,Development,Riyadh-DC,RedHat Enterprise,E-Commerce,19.6,21.0,404.48,99.87
+LOG-51005,2026-07-31,SRV-101,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,68.8,81.4,667.37,99.83
+LOG-51006,2026-04-16,SRV-107,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,62.3,69.0,932.25,99.52
+LOG-51007,2026-01-28,SRV-118,Staging,Riyadh-DC,Linux Ubuntu,Internal Apps,42.0,60.4,359.61,98.93
+LOG-51008,2026-07-04,SRV-106,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,29.0,39.8,736.57,99.36
+LOG-51009,2026-08-10,SRV-119,Development,AWS-Me-South,Linux Ubuntu,Internal Apps,6.7,27.9,516.75,98.61
+LOG-51010,2026-03-22,SRV-120,Development,Jeddah-DC,Windows Server,Internal Apps,17.8,26.2,407.04,97.57
+LOG-51011,2026-04-08,SRV-110,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,11.4,17.1,406.96,97.59
+LOG-51012,2026-03-19,SRV-106,Testing,AWS-Me-South,Windows Server,E-Commerce,14.1,16.8,334.79,97.3
+LOG-51013,2026-08-08,SRV-110,Production,Riyadh-DC,RedHat Enterprise,Data Engineering,93.7,53.1,542.19,99.59
+LOG-51014,2026-04-07,SRV-116,Staging,Riyadh-DC,Windows Server,Core Banking,57.3,43.9,364.26,98.93
+LOG-51015,2026-05-20,SRV-109,Development,Jeddah-DC,Windows Server,Data Engineering,10.0,31.5,686.66,99.22
+LOG-51016,2026-09-27,SRV-103,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,13.9,17.5,521.65,97.44
+LOG-51017,2026-05-06,SRV-107,Production,Riyadh-DC,Linux Ubuntu,Data Engineering,57.2,93.4,670.85,99.5
+LOG-51018,2026-04-05,SRV-115,Staging,AWS-Me-South,Linux Ubuntu,Cybersecurity,18.3,9.5,613.1,99.03
+LOG-51019,2026-01-13,SRV-110,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,47.6,36.8,636.91,98.99
+LOG-51020,2026-05-02,SRV-107,Production,Azure-UAE,Linux Ubuntu,Core Banking,99.0,82.0,912.08,99.7
+LOG-51021,2026-08-18,SRV-116,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,55.4,56.5,603.4,99.79
+LOG-51022,2026-05-04,SRV-106,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,80.4,84.1,998.13,99.79
+LOG-51023,2026-02-17,SRV-109,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,61.1,72.8,773.18,99.99
+LOG-51024,2026-11-13,SRV-117,Development,Riyadh-DC,Windows Server,Cybersecurity,9.5,19.7,692.13,98.4
+LOG-51025,2026-02-07,SRV-112,Staging,Jeddah-DC,RedHat Enterprise,Internal Apps,36.1,59.5,265.44,99.65
+LOG-51026,2026-01-07,SRV-105,Testing,Riyadh-DC,Windows Server,Cybersecurity,22.1,16.8,395.16,97.7
+LOG-51027,2026-04-14,SRV-112,Testing,AWS-Me-South,Linux Ubuntu,Internal Apps,6.0,31.0,543.96,99.28
+LOG-51028,2026-07-30,SRV-116,Testing,Azure-UAE,Linux Ubuntu,Internal Apps,20.0,16.2,522.98,99.86
+LOG-51029,2026-02-09,SRV-119,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,61.8,56.8,1151.85,99.68
+LOG-51030,2026-06-30,SRV-115,Staging,Jeddah-DC,Linux Ubuntu,Data Engineering,29.4,28.6,642.08,98.54
+LOG-51031,2026-05-18,SRV-109,Staging,Jeddah-DC,Windows Server,Internal Apps,27.9,50.9,387.89,99.06
+LOG-51032,2026-03-05,SRV-103,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,75.1,69.4,992.95,99.7
+LOG-51033,2026-07-24,SRV-108,Production,Jeddah-DC,Windows Server,Cybersecurity,29.7,68.8,1010.55,99.65
+LOG-51034,2026-05-07,SRV-120,Production,AWS-Me-South,Windows Server,Core Banking,57.4,98.0,1079.98,99.82
+LOG-51035,2026-09-01,SRV-105,Development,Azure-UAE,Linux Ubuntu,E-Commerce,7.2,11.4,633.12,99.3
+LOG-51036,2026-05-01,SRV-103,Production,Jeddah-DC,Windows Server,Data Engineering,76.1,57.5,593.54,100.0
+LOG-51037,2026-02-18,SRV-118,Production,Jeddah-DC,Windows Server,Internal Apps,68.6,79.7,818.77,99.63
+LOG-51038,2026-11-28,SRV-103,Production,AWS-Me-South,Windows Server,E-Commerce,88.5,83.8,749.2,99.94
+LOG-51039,2026-06-02,SRV-109,Production,Azure-UAE,RedHat Enterprise,E-Commerce,45.3,78.0,1053.57,99.96
+LOG-51040,2026-09-24,SRV-119,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,49.3,38.3,384.06,98.58
+LOG-51041,2026-09-25,SRV-113,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,31.2,77.9,484.3,99.71
+LOG-51042,2026-10-20,SRV-106,Production,Jeddah-DC,Windows Server,Core Banking,86.4,62.0,626.16,99.81
+LOG-51043,2026-09-01,SRV-118,Production,Azure-UAE,Linux Ubuntu,Data Engineering,42.0,90.8,694.06,99.51
+LOG-51044,2026-02-16,SRV-112,Staging,AWS-Me-South,RedHat Enterprise,Core Banking,62.4,61.6,268.43,98.53
+LOG-51045,2026-08-22,SRV-103,Production,Riyadh-DC,Linux Ubuntu,Core Banking,77.7,52.4,703.68,99.97
+LOG-51046,2026-07-02,SRV-114,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,46.8,78.5,1037.56,99.57
+LOG-51047,2026-03-03,SRV-113,Production,Jeddah-DC,Windows Server,E-Commerce,68.7,57.6,522.14,99.64
+LOG-51048,2026-05-09,SRV-111,Testing,Riyadh-DC,Windows Server,Cybersecurity,12.1,9.2,771.52,97.01
+LOG-51049,2026-03-22,SRV-105,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,55.0,46.8,290.09,99.23
+LOG-51050,2026-06-24,SRV-104,Development,Jeddah-DC,Windows Server,Cybersecurity,15.0,25.9,338.06,97.24
+LOG-51051,2026-08-06,SRV-120,Production,AWS-Me-South,Windows Server,Data Engineering,48.3,60.2,808.5,99.83
+LOG-51052,2026-02-08,SRV-114,Staging,Azure-UAE,RedHat Enterprise,E-Commerce,14.1,68.6,411.41,99.56
+LOG-51053,2026-05-24,SRV-106,Development,Riyadh-DC,RedHat Enterprise,Cybersecurity,10.6,29.8,566.55,98.3
+LOG-51054,2026-05-30,SRV-104,Testing,AWS-Me-South,Linux Ubuntu,Data Engineering,13.6,11.6,332.19,99.78
+LOG-51055,2026-02-20,SRV-114,Development,Jeddah-DC,Linux Ubuntu,Core Banking,12.0,29.8,508.39,99.13
+LOG-51056,2026-10-30,SRV-119,Testing,Azure-UAE,RedHat Enterprise,Cybersecurity,17.7,5.2,553.65,98.7
+LOG-51057,2026-10-14,SRV-117,Testing,Azure-UAE,RedHat Enterprise,Internal Apps,8.1,19.9,413.59,99.1
+LOG-51058,2026-03-11,SRV-117,Production,AWS-Me-South,Linux Ubuntu,Data Engineering,58.3,79.4,1003.82,99.92
+LOG-51059,2026-07-13,SRV-109,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,30.8,66.7,640.7,99.61
+LOG-51060,2026-02-17,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Core Banking,86.1,67.0,873.2,99.56
+LOG-51061,2026-05-17,SRV-111,Production,Jeddah-DC,Windows Server,E-Commerce,38.6,60.2,1132.25,99.69
+LOG-51062,2026-11-18,SRV-104,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,68.6,76.2,624.57,99.62
+LOG-51063,2026-03-05,SRV-107,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,23.0,42.4,425.5,98.63
+LOG-51064,2026-04-04,SRV-105,Development,Jeddah-DC,Linux Ubuntu,Core Banking,13.5,5.0,386.9,98.8
+LOG-51065,2026-10-15,SRV-109,Staging,AWS-Me-South,RedHat Enterprise,Core Banking,61.6,19.7,380.97,99.92
+LOG-51066,2026-01-15,SRV-104,Development,Azure-UAE,Windows Server,E-Commerce,2.0,27.0,527.29,99.09
+LOG-51067,2026-06-25,SRV-101,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,40.2,89.8,894.32,99.92
+LOG-51068,2026-06-02,SRV-116,Production,Riyadh-DC,Windows Server,E-Commerce,53.6,77.7,1047.87,99.65
+LOG-51069,2026-07-09,SRV-102,Staging,Jeddah-DC,Windows Server,Core Banking,41.4,66.3,461.65,99.09
+LOG-51070,2026-10-17,SRV-101,Staging,Riyadh-DC,Linux Ubuntu,Core Banking,38.9,74.0,517.63,99.46
+LOG-51071,2026-06-03,SRV-120,Development,AWS-Me-South,RedHat Enterprise,E-Commerce,16.4,21.3,733.73,98.69
+LOG-51072,2026-01-24,SRV-111,Development,Jeddah-DC,Windows Server,Core Banking,9.3,35.2,455.91,98.13
+LOG-51073,2026-09-07,SRV-113,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,68.8,27.5,365.88,99.73
+LOG-51074,2026-11-01,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,65.4,53.7,829.66,99.77
+LOG-51075,2026-05-05,SRV-109,Staging,Riyadh-DC,Windows Server,Data Engineering,26.7,25.0,470.73,99.54
+LOG-51076,2026-07-13,SRV-106,Development,Jeddah-DC,Linux Ubuntu,Cybersecurity,2.0,20.4,366.25,98.44
+LOG-51077,2026-06-13,SRV-107,Development,Azure-UAE,Windows Server,Cybersecurity,14.5,5.0,786.5,98.15
+LOG-51078,2026-11-10,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,68.1,79.3,625.58,99.99
+LOG-51079,2026-05-12,SRV-113,Testing,AWS-Me-South,Linux Ubuntu,E-Commerce,2.4,5.0,820.81,99.14
+LOG-51080,2026-07-05,SRV-113,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,88.5,56.8,732.46,99.79
+LOG-51081,2026-10-05,SRV-110,Production,Azure-UAE,Linux Ubuntu,Internal Apps,43.8,66.5,782.46,99.81
+LOG-51082,2026-09-03,SRV-101,Testing,AWS-Me-South,Windows Server,E-Commerce,2.0,29.5,369.44,98.22
+LOG-51083,2026-07-09,SRV-102,Production,Jeddah-DC,RedHat Enterprise,Internal Apps,81.1,97.4,484.0,99.64
+LOG-51084,2026-02-10,SRV-115,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,50.2,66.7,633.98,98.79
+LOG-51085,2026-11-07,SRV-113,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,40.4,36.6,254.36,98.6
+LOG-51086,2026-03-05,SRV-111,Production,Riyadh-DC,Windows Server,Internal Apps,80.9,80.4,676.55,99.78
+LOG-51087,2026-08-03,SRV-101,Testing,Jeddah-DC,Windows Server,Cybersecurity,16.4,30.0,639.21,97.34
+LOG-51088,2026-04-27,SRV-115,Production,Azure-UAE,RedHat Enterprise,Data Engineering,99.0,80.3,748.46,99.58
+LOG-51089,2026-09-30,SRV-118,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,99.0,54.1,1067.01,99.64
+LOG-51090,2026-01-18,SRV-108,Development,Azure-UAE,Linux Ubuntu,Cybersecurity,2.8,17.3,656.22,97.33
+LOG-51091,2026-06-16,SRV-102,Development,Jeddah-DC,Linux Ubuntu,Internal Apps,2.8,28.5,412.05,97.05
+LOG-51092,2026-05-08,SRV-119,Production,Azure-UAE,Windows Server,Data Engineering,72.2,91.7,780.62,99.55
+LOG-51093,2026-03-22,SRV-106,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,54.8,59.7,878.78,99.95
+LOG-51094,2026-11-24,SRV-107,Testing,Azure-UAE,RedHat Enterprise,Internal Apps,17.1,19.7,528.57,98.86
+LOG-51095,2026-01-22,SRV-107,Development,AWS-Me-South,Windows Server,E-Commerce,19.4,36.5,613.34,97.02
+LOG-51096,2026-01-16,SRV-102,Staging,Jeddah-DC,Linux Ubuntu,E-Commerce,74.7,23.3,453.62,98.73
+LOG-51097,2026-01-09,SRV-111,Staging,Jeddah-DC,Linux Ubuntu,Internal Apps,29.2,42.7,328.4,98.52
+LOG-51098,2026-02-26,SRV-115,Production,Riyadh-DC,RedHat Enterprise,Core Banking,46.9,80.8,470.55,99.52
+LOG-51099,2026-03-11,SRV-101,Production,Riyadh-DC,Linux Ubuntu,Internal Apps,89.1,66.4,526.2,99.85
+LOG-51100,2026-01-27,SRV-113,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,39.0,85.5,661.55,99.96
+LOG-51101,2026-04-02,SRV-106,Testing,Riyadh-DC,Linux Ubuntu,Internal Apps,7.8,11.3,480.45,97.44
+LOG-51102,2026-03-05,SRV-115,Staging,Azure-UAE,Windows Server,Data Engineering,38.1,48.7,488.9,99.31
+LOG-51103,2026-05-20,SRV-103,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,31.4,66.2,884.38,99.75
+LOG-51104,2026-06-30,SRV-106,Staging,AWS-Me-South,Linux Ubuntu,Data Engineering,55.4,56.0,331.79,99.0
+LOG-51105,2026-09-30,SRV-103,Staging,Jeddah-DC,Linux Ubuntu,Core Banking,52.1,58.0,315.99,99.45
+LOG-51106,2026-10-15,SRV-101,Production,Azure-UAE,Windows Server,E-Commerce,52.3,61.1,494.3,99.82
+LOG-51107,2026-11-17,SRV-111,Development,AWS-Me-South,Windows Server,Cybersecurity,2.0,35.2,842.25,99.54
+LOG-51108,2026-06-19,SRV-108,Staging,Riyadh-DC,RedHat Enterprise,Internal Apps,35.3,36.0,577.67,99.9
+LOG-51109,2026-10-07,SRV-111,Testing,Riyadh-DC,Windows Server,E-Commerce,11.4,9.7,508.26,98.69
+LOG-51110,2026-11-17,SRV-116,Production,AWS-Me-South,Linux Ubuntu,E-Commerce,48.2,75.1,568.68,99.75
+LOG-51111,2026-02-07,SRV-104,Development,Riyadh-DC,Windows Server,Internal Apps,19.3,24.8,600.96,97.92
+LOG-51112,2026-09-29,SRV-120,Staging,Azure-UAE,Linux Ubuntu,Data Engineering,17.8,44.6,486.5,98.88
+LOG-51113,2026-06-19,SRV-105,Production,AWS-Me-South,Windows Server,Core Banking,60.9,84.3,674.01,99.5
+LOG-51114,2026-07-01,SRV-119,Staging,Azure-UAE,Linux Ubuntu,E-Commerce,22.5,26.9,469.72,99.15
+LOG-51115,2026-05-12,SRV-116,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,51.3,87.1,606.53,100.0
+LOG-51116,2026-03-21,SRV-103,Testing,Jeddah-DC,Linux Ubuntu,Core Banking,8.3,9.7,566.97,99.03
+LOG-51117,2026-03-29,SRV-104,Staging,Azure-UAE,Linux Ubuntu,Core Banking,61.8,47.0,619.59,99.6
+LOG-51118,2026-06-13,SRV-105,Testing,Azure-UAE,Linux Ubuntu,Internal Apps,12.6,21.9,305.36,99.21
+LOG-51119,2026-08-31,SRV-113,Production,Azure-UAE,Linux Ubuntu,Internal Apps,76.0,68.0,1166.51,99.67
+LOG-51120,2026-02-01,SRV-102,Production,Jeddah-DC,Windows Server,Internal Apps,75.3,90.1,604.18,99.9
+LOG-51121,2026-05-07,SRV-120,Testing,AWS-Me-South,Windows Server,Cybersecurity,10.7,36.3,735.11,99.02
+LOG-51122,2026-01-09,SRV-113,Development,AWS-Me-South,RedHat Enterprise,Core Banking,10.6,24.7,764.9,98.25
+LOG-51123,2026-02-19,SRV-120,Testing,AWS-Me-South,Linux Ubuntu,Core Banking,11.8,6.9,427.73,99.26
+LOG-51124,2026-07-29,SRV-104,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,60.1,79.5,1197.41,99.94
+LOG-51125,2026-01-05,SRV-102,Production,AWS-Me-South,Windows Server,Data Engineering,86.0,70.7,1139.96,99.85
+LOG-51126,2026-02-05,SRV-113,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,10.8,15.3,587.87,97.5
+LOG-51127,2026-04-17,SRV-103,Production,Azure-UAE,Linux Ubuntu,Cybersecurity,86.2,51.7,628.28,99.65
+LOG-51128,2026-01-13,SRV-119,Staging,AWS-Me-South,Windows Server,Data Engineering,55.2,55.9,573.11,99.24
+LOG-51129,2026-04-04,SRV-109,Testing,Azure-UAE,Linux Ubuntu,E-Commerce,5.5,33.1,798.98,99.39
+LOG-51130,2026-02-17,SRV-115,Development,Riyadh-DC,RedHat Enterprise,Data Engineering,15.3,28.2,312.0,98.68
+LOG-51131,2026-09-24,SRV-112,Development,Azure-UAE,Linux Ubuntu,Internal Apps,13.5,18.7,394.07,98.73
+LOG-51132,2026-02-06,SRV-106,Production,Riyadh-DC,Windows Server,Data Engineering,87.4,76.0,962.04,99.76
+LOG-51133,2026-07-10,SRV-112,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,85.0,77.1,511.31,99.63
+LOG-51134,2026-08-16,SRV-119,Development,AWS-Me-South,Windows Server,Core Banking,19.4,14.0,737.52,99.28
+LOG-51135,2026-02-03,SRV-119,Staging,Riyadh-DC,Windows Server,Internal Apps,46.0,40.5,579.93,98.91
+LOG-51136,2026-02-24,SRV-108,Production,AWS-Me-South,Windows Server,Data Engineering,66.8,98.0,1186.84,99.78
+LOG-51137,2026-03-13,SRV-102,Production,Jeddah-DC,Linux Ubuntu,E-Commerce,64.5,75.5,911.79,99.64
+LOG-51138,2026-01-25,SRV-116,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,90.1,57.1,487.03,99.57
+LOG-51139,2026-11-21,SRV-104,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,71.1,85.1,470.71,99.6
+LOG-51140,2026-07-24,SRV-113,Production,Riyadh-DC,RedHat Enterprise,E-Commerce,28.2,59.7,1105.62,99.68
+LOG-51141,2026-01-16,SRV-117,Testing,Riyadh-DC,Windows Server,Data Engineering,16.0,22.2,494.01,98.26
+LOG-51142,2026-06-02,SRV-115,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,2.0,24.0,413.94,97.49
+LOG-51143,2026-01-26,SRV-120,Production,Jeddah-DC,Windows Server,Cybersecurity,68.9,91.6,1082.6,99.58
+LOG-51144,2026-09-24,SRV-117,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,50.5,67.1,869.51,99.88
+LOG-51145,2026-07-22,SRV-115,Production,Riyadh-DC,Linux Ubuntu,Core Banking,64.9,68.5,688.93,99.58
+LOG-51146,2026-04-16,SRV-110,Production,AWS-Me-South,Windows Server,Core Banking,84.3,76.2,533.24,99.53
+LOG-51147,2026-09-28,SRV-101,Production,Riyadh-DC,RedHat Enterprise,Cybersecurity,72.9,98.0,1006.61,99.7
+LOG-51148,2026-01-31,SRV-115,Production,Jeddah-DC,Linux Ubuntu,Data Engineering,58.1,73.6,723.17,99.66
+LOG-51149,2026-05-03,SRV-106,Testing,Riyadh-DC,Linux Ubuntu,E-Commerce,9.6,26.8,567.25,98.85
+LOG-51150,2026-05-11,SRV-108,Development,AWS-Me-South,Windows Server,Internal Apps,15.9,30.6,313.39,97.13
+LOG-51151,2026-02-03,SRV-111,Development,AWS-Me-South,Linux Ubuntu,E-Commerce,14.1,31.6,532.4,97.99
+LOG-51152,2026-02-23,SRV-110,Testing,Riyadh-DC,Linux Ubuntu,Cybersecurity,12.5,27.4,788.38,97.07
+LOG-51153,2026-03-03,SRV-102,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,67.2,50.1,612.65,99.92
+LOG-51154,2026-11-10,SRV-114,Testing,AWS-Me-South,Windows Server,Internal Apps,7.8,17.9,567.75,97.6
+LOG-51155,2026-07-19,SRV-118,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,38.3,54.5,584.23,98.93
+LOG-51156,2026-11-14,SRV-105,Staging,AWS-Me-South,Windows Server,Cybersecurity,16.2,48.1,250.93,98.87
+LOG-51157,2026-11-10,SRV-111,Development,Azure-UAE,Linux Ubuntu,E-Commerce,2.9,10.7,749.97,99.58
+LOG-51158,2026-07-17,SRV-112,Staging,Riyadh-DC,Linux Ubuntu,Cybersecurity,42.9,44.2,523.63,99.24
+LOG-51159,2026-06-29,SRV-112,Development,Azure-UAE,Windows Server,Data Engineering,2.0,36.6,697.95,99.65
+LOG-51160,2026-07-17,SRV-106,Production,Jeddah-DC,Linux Ubuntu,Internal Apps,66.6,70.8,1009.65,99.81
+LOG-51161,2026-05-24,SRV-117,Production,Riyadh-DC,Linux Ubuntu,Cybersecurity,54.6,40.1,854.35,99.96
+LOG-51162,2026-08-18,SRV-118,Production,Riyadh-DC,RedHat Enterprise,Internal Apps,50.9,75.3,642.0,99.6
+LOG-51163,2026-07-01,SRV-102,Staging,Jeddah-DC,Windows Server,Core Banking,53.4,39.9,334.05,99.39
+LOG-51164,2026-05-22,SRV-104,Testing,Azure-UAE,Linux Ubuntu,Cybersecurity,20.8,18.7,469.86,97.33
+LOG-51165,2026-07-20,SRV-120,Production,AWS-Me-South,Windows Server,E-Commerce,44.1,56.0,939.1,99.99
+LOG-51166,2026-11-15,SRV-108,Development,Jeddah-DC,Linux Ubuntu,E-Commerce,17.4,31.6,408.05,99.48
+LOG-51167,2026-03-14,SRV-101,Development,Riyadh-DC,RedHat Enterprise,Cybersecurity,3.1,10.3,316.22,98.52
+LOG-51168,2026-10-01,SRV-101,Testing,Riyadh-DC,Windows Server,Data Engineering,13.9,11.5,586.89,97.55
+LOG-51169,2026-02-13,SRV-103,Production,Azure-UAE,Linux Ubuntu,Core Banking,67.4,93.9,846.76,99.87
+LOG-51170,2026-06-25,SRV-112,Production,Jeddah-DC,Windows Server,Core Banking,58.5,48.6,798.81,99.93
+LOG-51171,2026-06-04,SRV-111,Staging,Riyadh-DC,Windows Server,Internal Apps,35.9,73.7,605.21,98.8
+LOG-51172,2026-09-09,SRV-115,Production,Riyadh-DC,Linux Ubuntu,E-Commerce,66.6,81.3,475.04,99.53
+LOG-51173,2026-11-03,SRV-114,Testing,AWS-Me-South,Windows Server,E-Commerce,13.4,17.1,753.77,98.42
+LOG-51174,2026-06-01,SRV-103,Development,Riyadh-DC,Linux Ubuntu,Cybersecurity,4.6,23.3,667.2,99.05
+LOG-51175,2026-06-09,SRV-107,Production,Azure-UAE,Linux Ubuntu,Data Engineering,79.2,44.4,628.86,99.55
+LOG-51176,2026-08-02,SRV-108,Production,Jeddah-DC,RedHat Enterprise,Data Engineering,50.0,64.5,782.61,99.55
+LOG-51177,2026-07-26,SRV-117,Production,Riyadh-DC,RedHat Enterprise,E-Commerce,70.3,73.7,494.52,99.86
+LOG-51178,2026-08-21,SRV-119,Testing,Jeddah-DC,Windows Server,E-Commerce,12.9,16.2,478.37,98.51
+LOG-51179,2026-07-28,SRV-117,Staging,Riyadh-DC,RedHat Enterprise,Internal Apps,41.0,71.7,457.69,99.12
+LOG-51180,2026-02-20,SRV-107,Production,AWS-Me-South,Linux Ubuntu,Cybersecurity,71.0,94.1,1035.71,99.91
+LOG-51181,2026-09-29,SRV-117,Testing,Jeddah-DC,Windows Server,E-Commerce,20.7,26.7,423.0,97.28
+LOG-51182,2026-07-24,SRV-107,Staging,Riyadh-DC,Windows Server,Internal Apps,14.8,30.6,576.82,98.6
+LOG-51183,2026-07-11,SRV-120,Production,Jeddah-DC,Linux Ubuntu,Cybersecurity,90.3,94.6,700.66,99.97
+LOG-51184,2026-03-25,SRV-115,Development,Azure-UAE,RedHat Enterprise,E-Commerce,11.7,12.7,500.37,97.88
+LOG-51185,2026-09-03,SRV-110,Development,Riyadh-DC,RedHat Enterprise,Core Banking,14.1,29.4,542.32,97.65
+LOG-51186,2026-04-08,SRV-117,Staging,Azure-UAE,Windows Server,Cybersecurity,21.7,47.1,613.01,98.88
+LOG-51187,2026-05-06,SRV-119,Production,AWS-Me-South,Windows Server,Data Engineering,26.5,98.0,1111.6,99.59
+LOG-51188,2026-04-25,SRV-112,Production,Jeddah-DC,Windows Server,E-Commerce,94.5,81.1,693.55,99.78
+LOG-51189,2026-07-14,SRV-116,Staging,AWS-Me-South,Linux Ubuntu,Internal Apps,40.3,60.5,514.44,99.05
+LOG-51190,2026-11-14,SRV-108,Production,Jeddah-DC,RedHat Enterprise,Cybersecurity,48.9,70.7,685.45,99.91
+LOG-51191,2026-01-02,SRV-119,Production,AWS-Me-South,Linux Ubuntu,Internal Apps,99.0,70.0,845.33,99.73
+LOG-51192,2026-05-22,SRV-120,Development,Jeddah-DC,Linux Ubuntu,Core Banking,9.2,27.4,339.22,98.98
+LOG-51193,2026-07-26,SRV-109,Development,Jeddah-DC,RedHat Enterprise,Core Banking,11.2,18.1,581.85,99.29
+LOG-51194,2026-08-09,SRV-111,Staging,Riyadh-DC,RedHat Enterprise,Data Engineering,42.4,54.5,321.33,98.58
+LOG-51195,2026-07-20,SRV-115,Development,AWS-Me-South,Windows Server,E-Commerce,19.6,15.5,825.36,98.25
+LOG-51196,2026-11-04,SRV-119,Production,AWS-Me-South,Windows Server,Cybersecurity,63.0,66.6,1187.86,99.96
+LOG-51197,2026-05-26,SRV-108,Staging,Riyadh-DC,Windows Server,Data Engineering,52.9,46.5,431.93,99.87
+LOG-51198,2026-03-18,SRV-107,Production,AWS-Me-South,RedHat Enterprise,Data Engineering,45.8,74.7,907.3,99.92
+LOG-51199,2026-07-31,SRV-101,Development,Riyadh-DC,Windows Server,Internal Apps,18.2,29.6,319.13,98.81
+LOG-51200,2026-09-25,SRV-106,Testing,Riyadh-DC,Windows Server,Core Banking,9.2,24.8,848.02,97.89
