@@ -1,5 +1,5 @@
 ☁️ Cloud & Server Infrastructure Utilization Dashboard (FinOps)
-
+![Dashboard Preview](dashboard.png)
 
 🎯 Project Overview
 
